@@ -1,25 +1,44 @@
 name: 更新活动数据
+
+# 北京时间 12:00 / 18:00 = UTC 04:00 / 10:00
 on:
+  # 首次推送代码后自动抓一次数据；之后数据文件的提交不会再次触发（[skip ci] + paths-ignore）
   push:
     paths-ignore:
       - 'data/**'
   schedule:
     - cron: '0 4,10 * * *'
   workflow_dispatch:
+
 permissions:
   contents: write
+
 jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: 检出代码
+        uses: actions/checkout@v4
+
+      - name: 设置 Python
+        uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: pip install requests beautifulsoup4
-      - run: python fetch_activities.py
-      - run: |
+
+      - name: 安装依赖
+        run: pip install requests beautifulsoup4
+
+      - name: 抓取并生成数据
+        run: python fetch_activities.py
+
+      - name: 提交数据文件
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/activities.json data/activities.js data/venues.json
-          if git diff --cached --quiet; then echo "no change"; else git commit -m "chore: auto update data [skip ci]" && git push; fi
+          if git diff --cached --quiet; then
+            echo "数据无变化，跳过提交"
+          else
+            git commit -m "chore: auto update activity data [skip ci]"
+            git push
+          fi
