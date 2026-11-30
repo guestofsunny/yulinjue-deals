@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>羽林决 · 低价活动看板</title>
+<style>
+  :root{
+    --bg:#f5f6f8; --card:#ffffff; --ink:#1f2430; --sub:#6b7280; --line:#e8eaef;
+    --brand:#2563eb; --brand-soft:#eff4ff; --hot:#e11d48; --warm:#f59e0b;
+    --green:#059669; --shadow:0 1px 3px rgba(16,24,40,.06),0 8px 24px rgba(16,24,40,.05);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:14px;line-height:1.5}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1440px;margin:0 auto;padding:0 20px 60px}
+
+  header{background:linear-gradient(135deg,#1e3a8a,#2563eb);color:#fff;padding:26px 0 22px;box-shadow:var(--shadow)}
+  header .wrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  h1{margin:0;font-size:24px;font-weight:700;letter-spacing:.5px}
+  .subtitle{margin-top:6px;font-size:13px;opacity:.85}
+  .meta{text-align:right;font-size:12px;opacity:.9;line-height:1.8}
+  .meta b{font-weight:600}
+  .live{display:inline-block;width:8px;height:8px;border-radius:50%;background:#4ade80;margin-right:6px;box-shadow:0 0 0 3px rgba(74,222,128,.25)}
+
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);margin-top:18px}
+  .panel-hd{padding:14px 18px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .panel-hd h2{margin:0;font-size:15px;font-weight:700}
+  .hint{font-size:12px;color:var(--sub)}
+
+  .controls{padding:16px 18px;display:flex;flex-wrap:wrap;gap:22px;align-items:flex-end}
+  .ctl-group{display:flex;flex-direction:column;gap:8px}
+  .ctl-label{font-size:12px;color:var(--sub);font-weight:600}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{border:1px solid var(--line);background:#fff;color:var(--ink);padding:7px 14px;border-radius:999px;cursor:pointer;font-size:13px;transition:.15s;user-select:none}
+  .chip:hover{border-color:var(--brand);color:var(--brand)}
+  .chip.on{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 2px 8px rgba(37,99,235,.3)}
+  .chip.day{min-width:104px;text-align:center}
+  .chip.day .d{font-weight:700}
+  .chip.day .n{font-size:11px;opacity:.75;margin-left:4px}
+
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-top:18px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow)}
+  .stat .k{font-size:12px;color:var(--sub)}
+  .stat .v{font-size:26px;font-weight:800;margin-top:4px;letter-spacing:-.5px}
+  .stat .v small{font-size:13px;font-weight:600;color:var(--sub);margin-left:3px}
+  .stat.hot .v{color:var(--hot)}
+  .stat.brand .v{color:var(--brand)}
+
+  .table-wrap{overflow-x:auto}
+  table{width:100%;border-collapse:collapse;font-size:13px;min-width:1120px}
+  thead th{background:#fafbfc;color:var(--sub);font-weight:600;text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);white-space:nowrap;position:sticky;top:0;z-index:2}
+  thead th.sortable{cursor:pointer;user-select:none}
+  thead th.sortable:hover{color:var(--brand);background:var(--brand-soft)}
+  thead th.sortable.on{color:var(--brand)}
+  .sort-arrow{font-size:10px;margin-left:4px;opacity:.4}
+  th.on .sort-arrow{opacity:1}
+  tbody td{padding:11px 12px;border-bottom:1px solid #f0f1f4;vertical-align:middle}
+  tbody tr:hover{background:#fafbff}
+  tbody tr:last-child td{border-bottom:none}
+  .rank{font-weight:800;color:var(--sub);width:38px;text-align:center}
+  .rank.top{color:var(--hot)}
+  .day-sep td{background:var(--brand-soft);font-weight:700;color:var(--brand);padding:9px 12px;font-size:13px}
+  .time{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--ink)}
+  .time .dash{color:var(--sub)}
+  .title-cell{max-width:270px}
+  .title-cell a{font-weight:600;color:#1d4ed8}
+  .title-cell a:hover{text-decoration:underline}
+  .org{font-size:11px;color:var(--sub);margin-top:2px}
+  .venue{max-width:180px;color:#374151}
+  .price{font-weight:800;color:var(--hot);font-size:15px;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .sign{min-width:118px}
+  .sign .num{font-variant-numeric:tabular-nums;font-weight:600}
+  .sign .num.full{color:var(--hot)}
+  .bar{height:5px;background:#eef0f4;border-radius:4px;margin-top:5px;overflow:hidden}
+  .bar i{display:block;height:100%;background:var(--green);border-radius:4px}
+  .bar i.warn{background:var(--warm)}
+  .bar i.full{background:var(--hot)}
+  .tag{display:inline-block;font-size:11px;padding:2px 8px;border-radius:6px;font-weight:600;white-space:nowrap}
+  .tag.no{background:#f1f5f9;color:#64748b}
+  .tag.part{background:#fff7ed;color:#c2410c}
+  .tag.all{background:#ffe4e6;color:#be123c}
+  .dist{font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}
+  .dist .km{color:var(--brand)}
+  .dist .est{color:var(--sub);font-size:11px;display:block}
+  .st{font-size:11px;padding:3px 8px;border-radius:6px;font-weight:600;white-space:nowrap}
+  .st-open{background:#ecfdf5;color:#047857}
+  .st-going{background:#eff6ff;color:#1d4ed8}
+  .st-full{background:#fef2f2;color:#dc2626}
+  .st-end{background:#f1f5f9;color:#64748b}
+  .go{color:var(--brand);font-weight:600;font-size:12px}
+  .go:hover{text-decoration:underline}
+  .empty{padding:40px;text-align:center;color:var(--sub)}
+
+  .note{padding:12px 18px;font-size:12px;color:var(--sub);background:#fbfcfe;border-top:1px solid var(--line);line-height:1.8}
+  .note b{color:#374151}
+
+  .map-box{height:420px;width:100%}
+  .map-loading{padding:20px;color:var(--sub);font-size:13px}
+  .spin{display:inline-block;width:12px;height:12px;border:2px solid var(--line);border-top-color:var(--brand);border-radius:50%;animation:sp .8s linear infinite;vertical-align:-2px;margin-right:6px}
+  @keyframes sp{to{transform:rotate(360deg)}}
+
+  footer{text-align:center;color:var(--sub);font-size:12px;padding:26px 0 0}
+  @media(max-width:720px){header .wrap{display:block}.meta{text-align:left;margin-top:12px}h1{font-size:20px}}
+</style>
+<script>
+  // GitHub Pages 静态托管没有 WorkBuddy 地图代理，仅在线应用环境启用代理配置
+  if(!/github\.io$/i.test(location.hostname)){
+    window._TMapSecurityConfig = {
+      serviceHost: 'http://127.0.0.1:__WB_HTTP_PORT__/_TMapService/_wbt/__WB_TMAP_SECRET__',
+    };
+  }
+</script>
+<script src="https://map.qq.com/api/gljs?v=1.exp&libraries=service"></script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div>
+      <h1>羽林决 · 低价活动看板</h1>
+      <div class="subtitle">最近 3 天 · 每天尚未开始的、非会员（游客）价格最低 50 场 · 距离 / 报名 / AA 费用一览</div>
+    </div>
+    <div class="meta">
+      <div><span class="live"></span><span id="refreshMsg">正在获取最新数据…</span></div>
+      <div>数据更新：<b id="updTime">—</b> · <span id="updateMode">每次打开自动抓取</span><a id="manualUpdate" href="https://github.com/guestofsunny/yulinjue-deals/actions/workflows/update-data.yml" target="_blank" rel="noopener" style="display:none;color:#fff;text-decoration:underline;margin-left:10px">手动更新</a></div>
+      <div>来源：<a href="https://www.yulinjue.com/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">yulinjue.com</a></div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="panel">
+    <div class="panel-hd">
+      <h2>筛选与基准点</h2>
+      <span class="hint">选择一个出发地，表格将显示各球馆到该地点的距离</span>
+    </div>
+    <div class="controls">
+      <div class="ctl-group">
+        <span class="ctl-label">日期</span>
+        <div class="chips" id="dayChips"></div>
+      </div>
+      <div class="ctl-group">
+        <span class="ctl-label">出发地（预设）</span>
+        <div class="chips" id="baseChips"></div>
+      </div>
+      <div class="ctl-group">
+        <span class="ctl-label">排序</span>
+        <div class="chips" id="sortChips">
+          <div class="chip on" data-sort="price">价格从低到高</div>
+          <div class="chip" data-sort="dist">距离从近到远</div>
+          <div class="chip" data-sort="sign">报名人数从多到少</div>
+          <div class="chip" data-sort="aa">AA 费用从少到多</div>
+        </div>
+        <span class="hint">再次点击同一项可切换升/降序；也可直接点击表头排序</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="stats" id="stats"></div>
+
+  <div class="panel">
+    <div class="panel-hd">
+      <h2>活动清单</h2>
+      <span class="hint" id="geoStatus">正在准备距离数据…</span>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th style="text-align:center">#</th>
+            <th>日期 / 时间</th>
+            <th>活动</th>
+            <th>球馆</th>
+            <th class="sortable" data-sort="price" id="priceHead">非会员价</th>
+            <th class="sortable" data-sort="sign" id="signHead">报名情况</th>
+            <th class="sortable" data-sort="aa" id="aaHead">AA 费用</th>
+            <th class="sortable" data-sort="dist" id="distHead">距离</th>
+            <th>状态</th>
+            <th>详情</th>
+          </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+    <div class="note" id="note"></div>
+  </div>
+
+  <div class="panel">
+    <div class="panel-hd">
+      <h2>位置地图（腾讯地图）</h2>
+      <span class="hint">蓝点为出发地，红点为球馆 · 点击红点查看活动</span>
+    </div>
+    <div id="map" class="map-box"></div>
+  </div>
+
+  <footer id="footerNote">每次打开页面自动抓取最新数据 · 距离为估算值，实际路线请以地图导航为准</footer>
+</div>
+
+<script src="data/activities.js"></script>
+<script>
+(function(){
+  'use strict';
+  var DATA = window.ACTIVITY_DATA || {activities:[],days:[],generated_at:'—'};
+  var IS_PAGES = /github\.io$/i.test(location.hostname);
+  var IS_ONLINE = (location.protocol === 'http:' || location.protocol === 'https:') && !IS_PAGES;
+
+  // 预设出发地（GCJ-02 坐标）
+  var BASES = [
+    {name:'蓟门桥', lat:39.9813, lng:116.3575},
+    {name:'复兴门', lat:39.9120, lng:116.3570},
+    {name:'国贸',   lat:39.9087, lng:116.4596},
+    {name:'马甸桥', lat:39.9770, lng:116.3890},
+    {name:'草桥',   lat:39.8550, lng:116.3448}
+  ];
+
+  // 球馆坐标兜底表（GCJ-02 估算；页面加载后会用腾讯地图地理编码校正）
+  var VENUE_FALLBACK = {
+    '209玉泉营羽毛球馆':[39.8460,116.3270],
+    'GAME ON运动中心（龙潭公园店）':[39.8720,116.4280],
+    '中国民航管理干部学院':[39.9800,116.4680],
+    '京旺家园体育馆':[40.0450,116.5030],
+    '北京中天路通智控科技有限公司':[39.9900,116.4000],
+    '北苑运动中心':[40.0360,116.4120],
+    '启航羽毛球馆':[40.0400,116.4100],
+    '奥林匹克森林公园(北园)体育园-气膜羽毛球馆':[40.0320,116.3870],
+    '威克多·大屯动力厂(西门)':[39.9950,116.3970],
+    '威克多悦动先锋羽毛球馆':[40.0100,116.4300],
+    '宝海精羽羽毛球馆':[39.9800,116.3500],
+    '小飞人运动中心（北京华宝大厦）':[39.9830,116.3480],
+    '巩华新村':[40.1100,116.2890],
+    '旭日星空羽毛球馆（关庄店）':[40.0240,116.4470],
+    '朝阳蓝黛羽毛球馆（立水桥店）':[40.0620,116.4160],
+    '青羽四惠东羽毛球馆':[39.9070,116.5130],
+    '领动羽毛球馆(三一产业园店)':[40.0800,116.3500],
+    '龙潭湖体育馆':[39.8720,116.4260],
+    '北京京体运动中心':[39.9300,116.3350],
+    '小熊羽毛球馆':[39.8900,116.4200],
+    '康城羽毛球馆':[39.9800,116.5100],
+    '朝来羽毛球馆':[40.0300,116.4050],
+    '209玉泉营羽毛球馆（原万众羽球）':[39.8460,116.3270],
+    '618羽毛球培训中心':[39.9300,116.4000],
+    'Flash林奥羽毛球馆':[40.0300,116.3900],
+    'SUPERBOX超级秀场·成寿寺运动中心':[39.8600,116.4600],
+    'VICTOR德健篮羽运动馆':[39.9300,116.4200],
+    '中马炫羿羽毛球训练基地(沙河校区)':[40.1500,116.2900],
+    '丽泽体育馆':[39.8650,116.3300],
+    '京体运动中心(西三旗店)':[40.0600,116.3400],
+    '伯明顿羽毛球馆':[39.9500,116.4000],
+    '健羽国际羽毛球馆':[39.9600,116.4200],
+    '六里桥乒羽网球馆':[39.8750,116.3200],
+    '动客空间(马甸)体育文化中心':[39.9770,116.3890],
+    '北京农业职业学院国际教育学院':[39.9500,116.2500],
+    '国家体育馆':[40.0240,116.3910],
+    '大羽龙骑篮羽运动中心':[39.9500,116.4500],
+    '威克多耀悦羽毛球馆':[39.9900,116.4200],
+    '宏昌竣羽毛球馆':[39.9200,116.4200],
+    '昌盛大厦':[39.9200,116.4100],
+    '時壹羽毛球馆':[39.9400,116.4000],
+    '正道求艺羽毛球俱乐部':[39.9600,116.3800],
+    '羽之道羽毛球馆':[39.9100,116.4200],
+    '羽翌羽毛球馆':[39.9200,116.4000],
+    '胜古体育馆（安贞店）':[39.9700,116.4000],
+    '胜达体育中心':[39.9500,116.3800],
+    '苹九(社区)篮羽中心':[39.9400,116.2200],
+    '酸碱度运动中心':[39.9700,116.4300],
+    '马坡羽毛球馆':[40.1300,116.6200]
+  };
+
+  // 排序字段配置：dir 为默认方向（1 升序 / -1 降序）
+  var SORTS = {
+    price: {label:'价格',      asc:'价格从低到高',     desc:'价格从高到低',     dir:1},
+    dist:  {label:'距离',      asc:'距离从近到远',     desc:'距离从远到近',     dir:1},
+    sign:  {label:'报名人数',  asc:'报名人数从少到多', desc:'报名人数从多到少', dir:-1},
+    aa:    {label:'AA 费用',   asc:'AA 费用从少到多',  desc:'AA 费用从多到少',  dir:1}
+  };
+
+  var state = {
+    day: DATA.days && DATA.days[0] ? DATA.days[0] : (DATA.activities[0]||{}).date,
+    base: 0,
+    sort: 'price',
+    sortDir: SORTS.price.dir,
+    venueGeo: {}
+  };
+  try{
+    var cached = JSON.parse(localStorage.getItem('ylj_venue_geo')||'{}');
+    state.venueGeo = cached;
+  }catch(e){}
+
+  function $(id){return document.getElementById(id)}
+  function haversine(a,b){
+    var R=6371, dLat=(b[0]-a[0])*Math.PI/180, dLng=(b[1]-a[1])*Math.PI/180;
+    var s=Math.sin(dLat/2)*Math.sin(dLat/2)+Math.cos(a[0]*Math.PI/180)*Math.cos(b[0]*Math.PI/180)*Math.sin(dLng/2)*Math.sin(dLng/2);
+    return 2*R*Math.asin(Math.sqrt(s));
+  }
+  function venueCoord(name){
+    if(state.venueGeo[name]) return state.venueGeo[name];
+    if(VENUE_FALLBACK[name]) return VENUE_FALLBACK[name];
+    return null;
+  }
+  function distKm(venue){
+    var c=venueCoord(venue);
+    if(!c) return null;
+    var b=BASES[state.base];
+    return haversine([b.lat,b.lng],c);
+  }
+  function fmtDay(d){var p=d.split('-');return p[1]+'月'+p[2]+'日'}
+  function weekday(d){return ['周日','周一','周二','周三','周四','周五','周六'][new Date(d+'T00:00:00').getDay()]}
+
+  function initChips(){
+    var dc=$('dayChips'), bc=$('baseChips');
+    dc.innerHTML=''; bc.innerHTML='';
+    if(!DATA.days.length) return;
+    DATA.days.forEach(function(d){
+      var n=DATA.activities.filter(function(a){return a.date===d}).length;
+      var el=document.createElement('div');
+      el.className='chip day'+(d===state.day?' on':'');
+      el.innerHTML='<span class="d">'+fmtDay(d)+'</span><span class="n">'+weekday(d)+' · '+n+'场</span>';
+      el.onclick=function(){state.day=d;initChips();render()};
+      dc.appendChild(el);
+    });
+    BASES.forEach(function(b,i){
+      var el=document.createElement('div');
+      el.className='chip'+(i===state.base?' on':'');
+      el.textContent=b.name;
+      el.onclick=function(){state.base=i;initChips();render();renderMap()};
+      bc.appendChild(el);
+    });
+    $('sortChips').querySelectorAll('.chip').forEach(function(el){
+      el.onclick=function(){ setSort(el.dataset.sort); };
+    });
+    document.querySelectorAll('thead th.sortable').forEach(function(el){
+      el.onclick=function(){ setSort(el.dataset.sort); };
+    });
+    syncSortUI();
+  }
+
+  function setSort(key){
+    if(!SORTS[key]) return;
+    if(state.sort===key) state.sortDir=-state.sortDir;
+    else { state.sort=key; state.sortDir=SORTS[key].dir; }
+    syncSortUI(); render();
+  }
+  function syncSortUI(){
+    $('sortChips').querySelectorAll('.chip').forEach(function(el){
+      var key=el.dataset.sort, cfg=SORTS[key], active=(key===state.sort);
+      el.classList.toggle('on', active);
+      el.textContent = active ? (state.sortDir===1?cfg.asc:cfg.desc) : cfg.asc;
+    });
+    document.querySelectorAll('thead th.sortable').forEach(function(el){
+      var key=el.dataset.sort, cfg=SORTS[key], active=(key===state.sort);
+      var label = key==='dist' ? ('距 '+BASES[state.base].name) : cfg.label;
+      el.classList.toggle('on', active);
+      el.innerHTML = esc(label)+'<span class="sort-arrow">'+(active?(state.sortDir===1?'▲':'▼'):'↕')+'</span>';
+    });
+  }
+
+  function statusHtml(s){
+    var m={'正在报名':'st-open','活动中':'st-going','已满员':'st-full','活动结束':'st-end','报名替补':'st-full'};
+    return '<span class="st '+(m[s]||'st-end')+'">'+(s||'—')+'</span>';
+  }
+  function aaHtml(t){
+    if(t==='AA付款') return '<span class="tag all">全场 AA</span>';
+    if(t==='球费AA') return '<span class="tag part">球费 AA</span>';
+    return '<span class="tag no">否</span>';
+  }
+  function signHtml(a){
+    var pct=a.capacity?Math.round(a.signed/a.capacity*100):0;
+    var cls=pct>=100?'full':(pct>=80?'warn':'');
+    return '<div class="sign"><span class="num'+(pct>=100?' full':'')+'">'+a.signed+' / '+a.capacity+' 人</span>'+
+           '<div class="bar"><i class="'+cls+'" style="width:'+Math.min(pct,100)+'%"></i></div></div>';
+  }
+  function distHtml(a){
+    var km=distKm(a.location);
+    if(km===null) return '<span class="dist">—</span>';
+    var drive=km*1.35;
+    return '<span class="dist"><span class="km">约 '+drive.toFixed(1)+' km</span>'+
+           '<span class="est">直线 '+km.toFixed(1)+' km</span></span>';
+  }
+
+  function render(){
+    var list=DATA.activities.filter(function(a){return a.date===state.day});
+    function aaRank(a){ return a.aa_type==='AA付款'?2:(a.aa_type==='球费AA'?1:0); }
+    var key=state.sort, dir=state.sortDir;
+    list.sort(function(x,y){
+      var d=0;
+      if(key==='price') d=x.guest_price-y.guest_price;
+      else if(key==='dist') d=(distKm(x.location)||99999)-(distKm(y.location)||99999);
+      else if(key==='sign') d=x.signed-y.signed;
+      else if(key==='aa') d=aaRank(x)-aaRank(y);
+      if(d) return d*dir;
+      // 同值时：价格低优先 → 已有报名优先 → 报名人数多优先 → 开始时间早优先
+      var dp=x.guest_price-y.guest_price; if(dp) return dp;
+      var hx=x.signed>0?0:1, hy=y.signed>0?0:1; if(hx!==hy) return hx-hy;
+      var ds=y.signed-x.signed; if(ds) return ds;
+      return String(x.start).localeCompare(String(y.start));
+    });
+
+    // 统计
+    var prices=list.map(function(a){return a.guest_price}),
+        min=Math.min.apply(null,prices), max=Math.max.apply(null,prices),
+        aa=list.filter(function(a){return a.aa_type!=='否'}).length,
+        open=list.filter(function(a){return a.status==='正在报名'}).length;
+    $('stats').innerHTML=
+      '<div class="stat brand"><div class="k">当日入选场次</div><div class="v">'+list.length+'<small>场</small></div></div>'+
+      '<div class="stat hot"><div class="k">最低非会员价</div><div class="v">¥'+min.toFixed(1)+'</div></div>'+
+      '<div class="stat"><div class="k">价格区间</div><div class="v" style="font-size:18px">¥'+min.toFixed(0)+' – ¥'+max.toFixed(0)+'</div></div>'+
+      '<div class="stat"><div class="k">正在报名 / AA 费用</div><div class="v">'+open+' <small>场 /</small> '+aa+' <small>场</small></div></div>';
+
+    syncSortUI();
+
+    // 表格
+    var html='';
+    list.forEach(function(a,i){
+      html+='<tr>'+
+        '<td class="rank'+(i<3?' top':'')+'">'+(i+1)+'</td>'+
+        '<td class="time">'+fmtDay(a.date)+' '+a.start+'<span class="dash"> – </span>'+a.end+'</td>'+
+        '<td class="title-cell"><a href="'+a.url+'" target="_blank" rel="noopener">'+esc(a.title)+'</a><div class="org">'+esc(a.organizer)+'</div></td>'+
+        '<td class="venue">'+esc(a.location)+'</td>'+
+        '<td class="price">¥'+a.guest_price.toFixed(2)+'</td>'+
+        '<td>'+signHtml(a)+'</td>'+
+        '<td>'+aaHtml(a.aa_type)+'</td>'+
+        '<td>'+distHtml(a)+'</td>'+
+        '<td>'+statusHtml(a.status)+'</td>'+
+        '<td><a class="go" href="'+a.url+'" target="_blank" rel="noopener">查看 ›</a></td>'+
+      '</tr>';
+    });
+    $('tbody').innerHTML=html||'<tr><td colspan="10" class="empty">'+(IS_PAGES?'数据正在生成中，请稍后刷新（首次需等待 GitHub Actions 完成）':'暂无数据')+'</td></tr>';
+
+    var kmList=list.map(function(a){return distKm(a.location)}).filter(function(x){return x!==null});
+    var avg=kmList.length?(kmList.reduce(function(s,x){return s+x},0)/kmList.length*1.35):0;
+    $('note').innerHTML='<b>说明：</b>仅显示尚未开始的活动；非会员价取活动页「游客价」；报名情况为「已报名 / 总名额」；'+
+      'AA 费用区分「全场 AA」「球费 AA」与「否」。距离为从 <b>'+BASES[state.base].name+'</b> 出发到球馆的'+
+      '<b>直线距离 × 1.35 的驾车估算</b>'+(kmList.length?'，当日平均约 '+avg.toFixed(1)+' km':'')+
+      '，仅作参考，实际路线请以地图导航为准。点击「查看」前往羽林决报名页。';
+    $('updTime').textContent=DATA.generated_at||'—';
+  }
+  function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+
+  // 腾讯地图：地理编码校正球馆坐标 + 地图标注
+  var map=null, markers=[], baseMarkers=[];
+  function initMap(){
+    if(IS_PAGES){
+      $('geoStatus').textContent='静态托管环境不加载地图，距离使用内置坐标估算';
+      $('map').innerHTML='<div class="map-loading">GitHub Pages 静态环境不加载地图，距离使用内置坐标估算；如需地图请在本地或 WorkBuddy 在线版打开</div>';
+      return;
+    }
+    if(typeof TMap==='undefined'){ $('geoStatus').innerHTML='地图服务未就绪，距离使用内置估算坐标'; return; }
+    try{
+      map=new TMap.Map('map',{zoom:11,center:new TMap.LatLng(39.96,116.40)});
+      renderMap();
+      geocodeVenues();
+    }catch(e){ $('geoStatus').textContent='地图初始化失败，距离使用内置估算坐标'; }
+  }
+  function renderMap(){
+    if(!map) return;
+    markers.forEach(function(m){m.setMap(null)}); markers=[];
+    baseMarkers.forEach(function(m){m.setMap(null)}); baseMarkers=[];
+    BASES.forEach(function(b,i){
+      var m=new TMap.Marker({position:new TMap.LatLng(b.lat,b.lng),map:map,
+        icon:new TMap.MarkerStyle({width:20,height:28,anchor:{x:10,y:28},
+          src:'data:image/svg+xml;charset=utf-8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="20" height="28"><path d="M10 0C4.5 0 0 4.5 0 10c0 7 10 18 10 18s10-11 10-18C20 4.5 15.5 0 10 0z" fill="#2563eb"/><circle cx="10" cy="10" r="3.5" fill="#fff"/></svg>')}),
+        label:'出发地 · '+b.name});
+      baseMarkers.push(m);
+    });
+    var list=DATA.activities.filter(function(a){return a.date===state.day});
+    var seen={};
+    list.forEach(function(a){
+      if(seen[a.location]) return; seen[a.location]=1;
+      var c=venueCoord(a.location); if(!c) return;
+      var m=new TMap.Marker({position:new TMap.LatLng(c[0],c[1]),map:map,
+        icon:new TMap.MarkerStyle({width:20,height:28,anchor:{x:10,y:28},
+          src:'data:image/svg+xml;charset=utf-8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="20" height="28"><path d="M10 0C4.5 0 0 4.5 0 10c0 7 10 18 10 18s10-11 10-18C20 4.5 15.5 0 10 0z" fill="#e11d48"/><circle cx="10" cy="10" r="3.5" fill="#fff"/></svg>')}),
+        label:a.location});
+      m.on('click',function(){window.open(a.url,'_blank')});
+      markers.push(m);
+    });
+  }
+  function geocodeVenues(){
+    if(typeof TMap==='undefined'||!TMap.service||!TMap.service.Geocoder) return;
+    var names=Object.keys(VENUE_FALLBACK).filter(function(n){return !state.venueGeo[n]});
+    if(!names.length){$('geoStatus').textContent='距离坐标已就绪（本地缓存）';return}
+    $('geoStatus').innerHTML='<span class="spin"></span>正在校正球馆坐标（'+names.length+' 个）…';
+    var geo=new TMap.service.Geocoder();
+    var done=0, changed=0;
+    names.forEach(function(name){
+      geo.getLocation({address:'北京市 '+name}).then(function(res){
+        var loc=res&&res.result&&res.result.location;
+        if(loc&&loc.lat&&loc.lng){state.venueGeo[name]=[loc.lat,loc.lng];changed++}
+      }).catch(function(){}).then(function(){
+        done++;
+        if(done===names.length){
+          try{localStorage.setItem('ylj_venue_geo',JSON.stringify(state.venueGeo))}catch(e){}
+          $('geoStatus').textContent='距离坐标已就绪'+(changed?'（校正 '+changed+' 个球馆）':'');
+          render(); renderMap();
+        }
+      });
+    });
+  }
+
+  function setMsg(html){ $('refreshMsg').innerHTML=html; }
+
+  // 在线模式：每次打开页面触发服务端现场抓取，并轮询直到完成
+  function autoRefresh(){
+    if(IS_PAGES){
+      setMsg('GitHub Pages · 数据由 Actions 定时更新');
+      $('updateMode').textContent='GitHub Actions 每天 12:00 / 18:00 更新';
+      $('manualUpdate').style.display='inline';
+      $('footerNote').textContent='数据由 GitHub Actions 每天 12:00 / 18:00 抓取更新 · 距离为估算值，实际路线请以地图导航为准';
+      return;
+    }
+    if(!IS_ONLINE){ setMsg('本地预览 · 静态数据'); return; }
+
+    // 先拉取服务端已有数据快速展示
+    fetch('/api/data').then(function(r){return r.json()}).then(function(d){
+      if(d && d.activities && d.activities.length){
+        DATA=d;
+        if(DATA.days.indexOf(state.day)<0) state.day=DATA.days[0];
+        initChips(); render(); renderMap();
+      }
+    }).catch(function(){});
+
+    setMsg('<span class="spin"></span>正在抓取最新数据…');
+    fetch('/api/refresh').then(function(r){return r.json()}).catch(function(){return {status:'error'}});
+
+    var ticks=0;
+    var timer=setInterval(function(){
+      ticks++;
+      fetch('/api/status').then(function(r){return r.json()}).then(function(s){
+        if(s.error){ setMsg('抓取失败：'+esc(s.error)); clearInterval(timer); return; }
+        if(!s.fetching && s.has_data){
+          clearInterval(timer);
+          fetch('/api/data').then(function(r){return r.json()}).then(function(d){
+            if(d && d.activities && d.activities.length){
+              DATA=d;
+              if(DATA.days.indexOf(state.day)<0) state.day=DATA.days[0];
+              initChips(); render(); renderMap();
+              setMsg('已更新 · <b>'+esc(d.generated_at)+'</b>');
+            }
+          }).catch(function(){ setMsg('数据已更新'); });
+        } else if(ticks>90){
+          clearInterval(timer); setMsg('抓取超时，显示缓存数据');
+        }
+      }).catch(function(){});
+    }, 2000);
+  }
+
+  initChips(); render();
+  if(document.readyState==='complete') initMap(); else window.addEventListener('load',initMap);
+  autoRefresh();
+})();
+</script>
+</body>
+</html>
