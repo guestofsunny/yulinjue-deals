@@ -195,6 +195,19 @@ def main():
     for loc in locs:
         print("  -", loc)
 
+    # 球馆坐标持久库: 已存在的坐标保留, 只报告新增未记录的球馆
+    geo_path = os.path.join(DATA_DIR, "venue_geo.json")
+    try:
+        with open(geo_path, encoding="utf-8") as f:
+            geo = json.load(f)
+    except Exception:
+        geo = {}
+    new_venues = [loc for loc in locs if loc not in geo]
+    if new_venues:
+        print(f"提示: {len(new_venues)} 个球馆尚无坐标记录（将在网页端地理编码后回填）:")
+        for loc in new_venues:
+            print("  +", loc)
+
 
 if __name__ == "__main__":
     main()

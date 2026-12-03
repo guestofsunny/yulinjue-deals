@@ -527,10 +527,29 @@
   // 在线模式：每次打开页面触发服务端现场抓取，并轮询直到完成
   function autoRefresh(){
     if(IS_PAGES){
-      setMsg('GitHub Pages · 数据由 Actions 定时更新');
+      setMsg('GitHub Pages · 正在校验最新数据…');
       $('updateMode').textContent='GitHub Actions 每天 12:00 / 18:00 更新';
       $('manualUpdate').style.display='inline';
       $('footerNote').textContent='数据由 GitHub Actions 每天 12:00 / 18:00 抓取更新 · 距离为估算值，实际路线请以地图导航为准';
+      // 破除 CDN/浏览器缓存：带时间戳重新拉取数据文件与坐标库
+      var ts=Date.now();
+      Promise.all([
+        fetch('data/activities.json?t='+ts,{cache:'no-store'}).then(function(r){return r.json()}).catch(function(){return null}),
+        fetch('data/venue_geo.json?t='+ts,{cache:'no-store'}).then(function(r){return r.json()}).catch(function(){return null})
+      ]).then(function(res){
+        var fresh=res[0], geo=res[1];
+        if(geo && Object.keys(geo).length){
+          try{localStorage.setItem('ylj_venue_geo',JSON.stringify(geo))}catch(e){}
+          Object.keys(geo).forEach(function(k){ if(!VENUE_FALLBACK[k]) VENUE_FALLBACK[k]=geo[k]; });
+          state.venueGeo=geo;
+        }
+        if(fresh && fresh.activities && fresh.activities.length && fresh.generated_at!==DATA.generated_at){
+          DATA=fresh;
+          if(DATA.days.indexOf(state.day)<0) state.day=DATA.days[0];
+          initChips(); render(); renderMap();
+        }
+        setMsg('GitHub Pages · 数据已更新 <b>'+esc(DATA.generated_at||'')+'</b>');
+      });
       return;
     }
     if(!IS_ONLINE){ setMsg('本地预览 · 静态数据'); return; }

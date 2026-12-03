@@ -255,6 +255,14 @@ class Handler(BaseHTTPRequestHandler):
                 self._send(404, "", "text/plain")
             return
 
+        if path in ("/data/activities.json", "/data/venue_geo.json"):
+            try:
+                with open(os.path.join(ROOT, "data", os.path.basename(path)), "rb") as f:
+                    self._send(200, f.read(), "application/json; charset=utf-8")
+            except Exception:
+                self._send(404, "", "text/plain")
+            return
+
         self._send(404, "Not Found", "text/plain; charset=utf-8")
 
 
