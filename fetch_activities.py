@@ -1,6 +1,6 @@
 """
 羽林决活动抓取脚本
-- 抓取最近3天全部活动
+- 抓取最近5天全部活动
 - 每天按“游客价(非会员价)”升序取前50场
 - 过滤测试数据
 - 抓取详情判断 AA 费用类型
@@ -118,7 +118,7 @@ def is_started(a):
 
 def main():
     today = date.today()
-    days = [(today + timedelta(days=d)).isoformat() for d in range(3)]
+    days = [(today + timedelta(days=d)).isoformat() for d in range(5)]
     print("目标日期:", days)
 
     # 1) 抓取全部活动

@@ -115,9 +115,9 @@ def is_test(a):
 
 
 def fetch_all():
-    """抓取最近3天、每天价格最低且尚未开始的50场活动"""
+    """抓取最近5天、每天价格最低且尚未开始的50场活动"""
     today = date.today()
-    days = [(today + timedelta(days=d)).isoformat() for d in range(3)]
+    days = [(today + timedelta(days=d)).isoformat() for d in range(5)]
 
     # 并发抓取列表页
     tasks = []
