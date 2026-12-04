@@ -8,7 +8,7 @@ GitHub Pages 地址（开启 Pages 后可用）：
 
 **https://guestofsunny.github.io/yulinjue-deals/**
 
-数据由 GitHub Actions 每天 **北京时间 12:00 / 18:00** 自动抓取并更新，页面本身是静态的，打开时读取仓库里的 `data/activities.js`。
+数据由 GitHub Actions 每天 **北京时间 06:00 / 10:00 / 14:00 / 18:00 / 20:00** 自动抓取并更新，页面本身是静态的，打开时读取仓库里的 `data/activities.js`。
 
 ## 手动更新数据
 
@@ -21,7 +21,7 @@ GitHub Pages 地址（开启 Pages 后可用）：
 ## 数据更新机制
 
 - 工作流文件：`.github/workflows/update-data.yml`
-- 触发方式：`push`（推送代码后自动抓一次）、定时 `0 4,10 * * *`（UTC，对应北京时间 12:00 和 18:00）、手动 `workflow_dispatch`
+- 触发方式：`push`（推送代码后自动抓一次）、定时 `0 22,2,6,10,12 * * *`（UTC，22:00 对应次日北京时间 06:00，其余依次对应 10:00 / 14:00 / 18:00 / 20:00）、手动 `workflow_dispatch`
 - 抓取脚本：`fetch_activities.py`（依赖 `requests`、`beautifulsoup4`）
 - 输出文件：
   - `data/activities.json`：完整数据

@@ -1,13 +1,13 @@
 name: 更新活动数据
 
-# 北京时间 12:00 / 18:00 = UTC 04:00 / 10:00
+# 北京时间 06:00 / 10:00 / 14:00 / 18:00 / 20:00 = UTC 22:00（前一日）/ 02:00 / 06:00 / 10:00 / 12:00
 on:
   # 首次推送代码后自动抓一次数据；之后数据文件的提交不会再次触发（[skip ci] + paths-ignore）
   push:
     paths-ignore:
       - 'data/**'
   schedule:
-    - cron: '0 4,10 * * *'
+    - cron: '0 22,2,6,10,12 * * *'
   workflow_dispatch:
 
 permissions:

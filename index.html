@@ -528,9 +528,9 @@
   function autoRefresh(){
     if(IS_PAGES){
       setMsg('GitHub Pages · 正在校验最新数据…');
-      $('updateMode').textContent='GitHub Actions 每天 12:00 / 18:00 更新';
+      $('updateMode').textContent='GitHub Actions 每天 06:00 / 10:00 / 14:00 / 18:00 / 20:00 更新';
       $('manualUpdate').style.display='inline';
-      $('footerNote').textContent='数据由 GitHub Actions 每天 12:00 / 18:00 抓取更新 · 距离为估算值，实际路线请以地图导航为准';
+      $('footerNote').textContent='数据由 GitHub Actions 每天 06:00 / 10:00 / 14:00 / 18:00 / 20:00 抓取更新 · 距离为估算值，实际路线请以地图导航为准';
       // 破除 CDN/浏览器缓存：带时间戳重新拉取数据文件与坐标库
       var ts=Date.now();
       Promise.all([
