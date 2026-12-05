@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05 10:53:08",
+  "generated_at": "2026-12-05 12:56:42",
   "source": "https://www.yulinjue.com",
   "days": [
     "2026-12-05",
@@ -10,1070 +10,45 @@
   ],
   "activities": [
     {
-      "id": "1679954",
-      "url": "https://www.yulinjue.com/activitys/1679954.html",
-      "title": "启航俱乐部周末普通睌场3H34～39元2H 25～30元",
+      "id": "1680043",
+      "url": "https://www.yulinjue.com/activitys/1680043.html",
+      "title": "羽毛球初级步伐培训",
       "date": "2026-12-05",
-      "start": "19:00",
+      "start": "21:00",
       "end": "22:00",
-      "location": "启航羽毛球馆",
-      "organizer": "启航华彩羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 .00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 30.00 /人",
-      "guest_price": 30.0,
-      "all_guest_prices": [
-        30.0
-      ],
-      "signed": 8,
-      "capacity": 24,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 1,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679630",
-      "url": "https://www.yulinjue.com/activitys/1679630.html",
-      "title": "羽翌周六晚场19-22点中高水平对抗局（3-5级）",
-      "date": "2026-12-05",
-      "start": "19:00",
-      "end": "22:00",
-      "location": "羽翌羽毛球馆",
-      "organizer": "羽翌羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 30.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 30.00 /人",
-      "guest_price": 30.0,
-      "all_guest_prices": [
-        30.0
-      ],
-      "signed": 3,
-      "capacity": 8,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 2,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679624",
-      "url": "https://www.yulinjue.com/activitys/1679624.html",
-      "title": "朵朵羽球俱乐部（第1次参加活动请加微信进群A球费）",
-      "date": "2026-12-05",
-      "start": "20:00",
-      "end": "22:00",
-      "location": "北京中天路通智控科技有限公司",
-      "organizer": "朵朵羽球俱乐部",
-      "fee_text": "活动费用： 会员 30.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 30.00 /人",
-      "guest_price": 30.0,
-      "all_guest_prices": [
-        30.0
-      ],
-      "signed": 13,
-      "capacity": 24,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 3,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679725",
-      "url": "https://www.yulinjue.com/activitys/1679725.html",
-      "title": "保路通羽毛球聚乐部",
-      "date": "2026-12-05",
-      "start": "20:00",
-      "end": "22:00",
-      "location": "北京国际温泉酒店",
-      "organizer": "保路通羽毛球聚乐部",
-      "fee_text": "活动费用： 会员 50.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 50.00 /人 | 女会员 30.00 /人\n\t\t\t\t\t\t\t\t\t\t\t女游客 30.00 /人",
-      "guest_price": 30.0,
-      "all_guest_prices": [
-        50.0,
-        30.0
-      ],
-      "signed": 5,
-      "capacity": 6,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 4,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679578",
-      "url": "https://www.yulinjue.com/activitys/1679578.html",
-      "title": "无忧大羽龙骑羽毛球俱乐部",
-      "date": "2026-12-05",
-      "start": "19:00",
-      "end": "21:00",
-      "location": "大羽龙骑篮羽运动中心",
-      "organizer": "无忧羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 35.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 36.00 /人 | 女会员 30.00 /人\n\t\t\t\t\t\t\t\t\t\t\t女游客 31.00 /人",
-      "guest_price": 31.0,
-      "all_guest_prices": [
-        36.0,
-        31.0
-      ],
-      "signed": 18,
-      "capacity": 19,
-      "status": "报名替补",
-      "list_aa": false,
-      "rank": 5,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679838",
-      "url": "https://www.yulinjue.com/activitys/1679838.html",
-      "title": "国家体育馆快乐约球^O^周末场3h特惠（球自备）",
-      "date": "2026-12-05",
-      "start": "19:00",
-      "end": "22:00",
-      "location": "国家体育馆",
-      "organizer": "北京呼风唤羽俱乐部",
-      "fee_text": "活动费用： 会员 35.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 35.00 /人",
-      "guest_price": 35.0,
-      "all_guest_prices": [
-        35.0
-      ],
-      "signed": 2,
-      "capacity": 14,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 6,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679653",
-      "url": "https://www.yulinjue.com/activitys/1679653.html",
-      "title": "羽石俱进",
-      "date": "2026-12-05",
-      "start": "19:00",
-      "end": "21:00",
-      "location": "苹九（社区）蓝羽中心",
-      "organizer": "羽石俱进",
-      "fee_text": "活动费用： 会员 45.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 45.00 /人 | 女会员 40.00 /人\n\t\t\t\t\t\t\t\t\t\t\t女游客 40.00 /人",
-      "guest_price": 40.0,
-      "all_guest_prices": [
-        45.0,
-        40.0
-      ],
-      "signed": 20,
-      "capacity": 26,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 7,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679643",
-      "url": "https://www.yulinjue.com/activitys/1679643.html",
-      "title": "周六羽毛球活动",
-      "date": "2026-12-05",
-      "start": "19:00",
-      "end": "21:00",
-      "location": "浩泰运动馆（兴隆店）",
-      "organizer": "北京羽乐康源羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 45.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 45.00 /人 | 女会员 40.00 /人\n\t\t\t\t\t\t\t\t\t\t\t女游客 40.00 /人",
-      "guest_price": 40.0,
-      "all_guest_prices": [
-        45.0,
-        40.0
-      ],
-      "signed": 12,
-      "capacity": 12,
-      "status": "已满员",
-      "list_aa": false,
-      "rank": 8,
-      "aa_type": "球费AA"
-    },
-    {
-      "id": "1679525",
-      "url": "https://www.yulinjue.com/activitys/1679525.html",
-      "title": "北京西部羽毛球俱乐部",
-      "date": "2026-12-05",
-      "start": "19:00",
-      "end": "21:00",
-      "location": "卢沟飞羽羽毛球馆",
-      "organizer": "北京西部羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 45.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 45.00 /人",
-      "guest_price": 45.0,
-      "all_guest_prices": [
-        45.0
-      ],
-      "signed": 22,
-      "capacity": 28,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 9,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679661",
-      "url": "https://www.yulinjue.com/activitys/1679661.html",
-      "title": "宝海【2H包球+免费停车】7-9女士45元🍉",
-      "date": "2026-12-05",
-      "start": "19:00",
-      "end": "21:00",
-      "location": "宝海精羽羽毛球馆",
-      "organizer": "宝海精羽会",
-      "fee_text": "活动费用： 会员 48.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 48.00 /人 | 女会员 45.00 /人\n\t\t\t\t\t\t\t\t\t\t\t女游客 45.00 /人",
-      "guest_price": 45.0,
-      "all_guest_prices": [
-        48.0,
-        45.0
-      ],
-      "signed": 7,
-      "capacity": 12,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 10,
-      "aa_type": "否"
-    },
-    {
-      "id": "1680059",
-      "url": "https://www.yulinjue.com/activitys/1680059.html",
-      "title": "细糠YY05 🌞暖气供应🍓周6️⃣中高对抗 2h【预付场地费➕A球】",
-      "date": "2026-12-05",
-      "start": "19:00",
-      "end": "21:00",
-      "location": "东羽体育羽毛球馆",
-      "organizer": "🍓草莓羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 45.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 45.00 /人",
-      "guest_price": 45.0,
-      "all_guest_prices": [
-        45.0
-      ],
-      "signed": 0,
-      "capacity": 26,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 11,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679656",
-      "url": "https://www.yulinjue.com/activitys/1679656.html",
-      "title": "【伯明顿羽毛球俱乐部】西三环 周六【晚上8-10】来层高10米 气垫 双龙骨 标准比赛地胶 通风良好的好球馆🏸 🎁 爽爽💦局 AA球费  球馆对面10米停车场入口",
-      "date": "2026-12-05",
-      "start": "20:00",
-      "end": "22:00",
-      "location": "伯明顿羽毛球馆",
-      "organizer": "伯明顿羽球俱乐部",
-      "fee_text": "活动费用： 会员 45.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 56.00 /人 | 女会员 43.00 /人\n\t\t\t\t\t\t\t\t\t\t\t女游客 45.00 /人",
-      "guest_price": 45.0,
-      "all_guest_prices": [
-        56.0,
-        45.0
-      ],
-      "signed": 1,
-      "capacity": 12,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 12,
-      "aa_type": "球费AA"
-    },
-    {
-      "id": "1679748",
-      "url": "https://www.yulinjue.com/activitys/1679748.html",
-      "title": "【华电附中.新手】周六晚上8-10点",
-      "date": "2026-12-05",
-      "start": "20:00",
-      "end": "22:00",
-      "location": "华北电力大学附属中学羽毛球馆",
-      "organizer": "翱翔羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 40.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 45.00 /人",
-      "guest_price": 45.0,
-      "all_guest_prices": [
-        45.0
-      ],
-      "signed": 6,
-      "capacity": 8,
-      "status": "报名替补",
-      "list_aa": false,
-      "rank": 13,
-      "aa_type": "否"
-    },
-    {
-      "id": "1680075",
-      "url": "https://www.yulinjue.com/activitys/1680075.html",
-      "title": "【华电.初中级】周六晚上8-10点",
-      "date": "2026-12-05",
-      "start": "20:00",
-      "end": "22:00",
-      "location": "华北电力大学附属中学羽毛球馆",
-      "organizer": "翱翔羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 40.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 45.00 /人",
-      "guest_price": 45.0,
-      "all_guest_prices": [
-        45.0
-      ],
-      "signed": 6,
-      "capacity": 12,
-      "status": "报名替补",
-      "list_aa": false,
-      "rank": 14,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679603",
-      "url": "https://www.yulinjue.com/activitys/1679603.html",
-      "title": "🔥羽之道晚 8-10点中高级+初级（含球）",
-      "date": "2026-12-05",
-      "start": "20:00",
-      "end": "22:00",
-      "location": "羽之道羽毛球馆",
-      "organizer": "亮羽🏸俱乐部",
-      "fee_text": "活动费用： 会员 47.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 49.00 /人 | 女会员 45.00 /人\n\t\t\t\t\t\t\t\t\t\t\t女游客 47.00 /人",
-      "guest_price": 47.0,
-      "all_guest_prices": [
-        49.0,
-        47.0
-      ],
-      "signed": 25,
-      "capacity": 30,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 15,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679791",
-      "url": "https://www.yulinjue.com/activitys/1679791.html",
-      "title": "周六北交大羽毛球 7-9",
-      "date": "2026-12-05",
-      "start": "19:00",
-      "end": "21:00",
-      "location": "北京交通大学体育馆",
-      "organizer": "海淀羽毛球",
-      "fee_text": "活动费用： 会员 48.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 48.00 /人",
-      "guest_price": 48.0,
-      "all_guest_prices": [
-        48.0
-      ],
-      "signed": 4,
-      "capacity": 7,
-      "status": "报名替补",
-      "list_aa": false,
-      "rank": 16,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679567",
-      "url": "https://www.yulinjue.com/activitys/1679567.html",
-      "title": "羽动非凡俱乐部",
-      "date": "2026-12-05",
-      "start": "19:00",
-      "end": "21:00",
       "location": "二商羽毛球馆",
-      "organizer": "羽动非凡俱乐部",
-      "fee_text": "活动费用： 会员 49.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 49.00 /人",
-      "guest_price": 49.0,
+      "organizer": "资深羽毛球系统研究会",
+      "fee_text": "活动费用： 会员 68.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 68.00 /人",
+      "guest_price": 68.0,
       "all_guest_prices": [
-        49.0
-      ],
-      "signed": 17,
-      "capacity": 20,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 17,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679669",
-      "url": "https://www.yulinjue.com/activitys/1679669.html",
-      "title": "【艾克斯 周六19-21点新手/混双娱乐/对抗两小时包球】+免费停车🅿️免费洗澡🛀空调开放",
-      "date": "2026-12-05",
-      "start": "19:00",
-      "end": "21:00",
-      "location": "X SPACE 艾克斯运动空间",
-      "organizer": "全勤有奖",
-      "fee_text": "活动费用： 会员 50.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 50.00 /人 | 女会员 50.00 /人\n\t\t\t\t\t\t\t\t\t\t\t女游客 50.00 /人",
-      "guest_price": 50.0,
-      "all_guest_prices": [
-        50.0,
-        50.0
-      ],
-      "signed": 14,
-      "capacity": 26,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 18,
-      "aa_type": "球费AA"
-    },
-    {
-      "id": "1679695",
-      "url": "https://www.yulinjue.com/activitys/1679695.html",
-      "title": "🏸羽君同乐🏸中高手训练队",
-      "date": "2026-12-05",
-      "start": "19:00",
-      "end": "21:00",
-      "location": "橙狮中心京西体育馆",
-      "organizer": "🏸羽君同乐🏸中高手训练队",
-      "fee_text": "活动费用： 会员 45.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 50.00 /人",
-      "guest_price": 50.0,
-      "all_guest_prices": [
-        50.0
-      ],
-      "signed": 8,
-      "capacity": 25,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 19,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679641",
-      "url": "https://www.yulinjue.com/activitys/1679641.html",
-      "title": "🏸羽君同乐🏸中高手训练队",
-      "date": "2026-12-05",
-      "start": "20:00",
-      "end": "22:00",
-      "location": "橙狮中心京西体育馆",
-      "organizer": "🏸羽君同乐🏸中高手训练队",
-      "fee_text": "活动费用： 会员 45.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 50.00 /人",
-      "guest_price": 50.0,
-      "all_guest_prices": [
-        50.0
-      ],
-      "signed": 4,
-      "capacity": 26,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 20,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679741",
-      "url": "https://www.yulinjue.com/activitys/1679741.html",
-      "title": "首钢篮球中心～周六晚场7-9～51元包球-yy09",
-      "date": "2026-12-05",
-      "start": "19:00",
-      "end": "21:00",
-      "location": "冠军一号",
-      "organizer": "羽丰联盟",
-      "fee_text": "活动费用： 会员 51.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 51.00 /人",
-      "guest_price": 51.0,
-      "all_guest_prices": [
-        51.0
-      ],
-      "signed": 30,
-      "capacity": 30,
-      "status": "已满员",
-      "list_aa": false,
-      "rank": 21,
-      "aa_type": "否"
-    },
-    {
-      "id": "1682937",
-      "url": "https://www.yulinjue.com/activitys/1682937.html",
-      "title": "【西藏大厦私密贵宾场】【2h特惠双打】晚7-9点【限时特惠】【报名微电管理确认场地号再出发哦】",
-      "date": "2026-12-05",
-      "start": "19:00",
-      "end": "21:00",
-      "location": "北京西藏大厦酒店-B座",
-      "organizer": "羽乐人生",
-      "fee_text": "活动费用： 会员 55.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 55.00 /人",
-      "guest_price": 55.0,
-      "all_guest_prices": [
-        55.0
-      ],
-      "signed": 6,
-      "capacity": 13,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 22,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679812",
-      "url": "https://www.yulinjue.com/activitys/1679812.html",
-      "title": "羽你上瘾，和平里俱乐部活动重新恢复，2小时2块场地畅打，长期羽毛球活动。",
-      "date": "2026-12-05",
-      "start": "19:30",
-      "end": "21:30",
-      "location": "朝阳社区学院体育馆",
-      "organizer": "羽你上瘾",
-      "fee_text": "活动费用： 会员 55.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 55.00 /人 | 女会员 55.00 /人\n\t\t\t\t\t\t\t\t\t\t\t女游客 55.00 /人",
-      "guest_price": 55.0,
-      "all_guest_prices": [
-        55.0,
-        55.0
-      ],
-      "signed": 10,
-      "capacity": 12,
-      "status": "报名替补",
-      "list_aa": false,
-      "rank": 23,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679549",
-      "url": "https://www.yulinjue.com/activitys/1679549.html",
-      "title": "望京羽乐俱乐部周六晚7-9活动",
-      "date": "2026-12-05",
-      "start": "19:00",
-      "end": "21:00",
-      "location": "宏昌竣羽毛球馆",
-      "organizer": "望京羽乐羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 57.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 58.00 /人 | 女会员 55.00 /人\n\t\t\t\t\t\t\t\t\t\t\t女游客 56.00 /人",
-      "guest_price": 56.0,
-      "all_guest_prices": [
-        58.0,
-        56.0
-      ],
-      "signed": 8,
-      "capacity": 24,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 24,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679770",
-      "url": "https://www.yulinjue.com/activitys/1679770.html",
-      "title": "❤️ 运诚俱乐部周六晚上7-9点:新手专场➕高手对抗专用场",
-      "date": "2026-12-05",
-      "start": "19:00",
-      "end": "21:00",
-      "location": "运动诚选篮羽中心",
-      "organizer": "运诚俱乐部",
-      "fee_text": "活动费用： 会员 56.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 56.00 /人",
-      "guest_price": 56.0,
-      "all_guest_prices": [
-        56.0
-      ],
-      "signed": 6,
-      "capacity": 36,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 25,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679978",
-      "url": "https://www.yulinjue.com/activitys/1679978.html",
-      "title": "🌈西站李宁【周六晚场】场地费41+A球费👗女士减3元🔥等位够4位加场🫟群内已成局🍿欢迎新伙伴",
-      "date": "2026-12-05",
-      "start": "19:00",
-      "end": "21:00",
-      "location": "李宁博乐光耀羽毛球馆",
-      "organizer": "呼风唤羽",
-      "fee_text": "活动费用： 会员 60.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 60.00 /人 | 女会员 57.00 /人\n\t\t\t\t\t\t\t\t\t\t\t女游客 57.00 /人",
-      "guest_price": 57.0,
-      "all_guest_prices": [
-        60.0,
-        57.0
-      ],
-      "signed": 0,
-      "capacity": 12,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 26,
-      "aa_type": "球费AA"
-    },
-    {
-      "id": "1679617",
-      "url": "https://www.yulinjue.com/activitys/1679617.html",
-      "title": "以球会友up",
-      "date": "2026-12-05",
-      "start": "19:00",
-      "end": "21:00",
-      "location": "北京京体运动中心",
-      "organizer": "以球会友up",
-      "fee_text": "活动费用： 会员 55.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 57.00 /人",
-      "guest_price": 57.0,
-      "all_guest_prices": [
-        57.0
-      ],
-      "signed": 20,
-      "capacity": 32,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 27,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679537",
-      "url": "https://www.yulinjue.com/activitys/1679537.html",
-      "title": "奥森天羿周六对抗场",
-      "date": "2026-12-05",
-      "start": "19:00",
-      "end": "21:00",
-      "location": "奥森南园羽毛球馆",
-      "organizer": "天羿羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 58.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 63.00 /人 | 女会员 53.00 /人\n\t\t\t\t\t\t\t\t\t\t\t女游客 58.00 /人",
-      "guest_price": 58.0,
-      "all_guest_prices": [
-        63.0,
-        58.0
-      ],
-      "signed": 12,
-      "capacity": 18,
-      "status": "报名替补",
-      "list_aa": false,
-      "rank": 28,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679704",
-      "url": "https://www.yulinjue.com/activitys/1679704.html",
-      "title": "女双爆汗局",
-      "date": "2026-12-05",
-      "start": "19:00",
-      "end": "21:00",
-      "location": "北京京体运动中心",
-      "organizer": "以球会友up",
-      "fee_text": "活动费用： 会员 57.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 58.00 /人",
-      "guest_price": 58.0,
-      "all_guest_prices": [
-        58.0
-      ],
-      "signed": 0,
-      "capacity": 14,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 29,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679983",
-      "url": "https://www.yulinjue.com/activitys/1679983.html",
-      "title": "【京体-8-10点】亚四，含拍照📷，双打分组活动，免费洗澡停车",
-      "date": "2026-12-05",
-      "start": "20:00",
-      "end": "22:00",
-      "location": "北京京体运动中心",
-      "organizer": "以球会友up",
-      "fee_text": "活动费用： 会员 57.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 58.00 /人",
-      "guest_price": 58.0,
-      "all_guest_prices": [
-        58.0
-      ],
-      "signed": 2,
-      "capacity": 14,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 30,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679968",
-      "url": "https://www.yulinjue.com/activitys/1679968.html",
-      "title": "周六晚上 8-10 点，男 5+， 女 4 北交左右，",
-      "date": "2026-12-05",
-      "start": "20:00",
-      "end": "22:00",
-      "location": "北京交通大学综合体育馆",
-      "organizer": "男 8+女 3 .5+",
-      "fee_text": "活动费用： 会员 58.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 58.00 /人",
-      "guest_price": 58.0,
-      "all_guest_prices": [
-        58.0
+        68.0
       ],
       "signed": 0,
       "capacity": 4,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 31,
+      "rank": 1,
       "aa_type": "否"
     },
     {
-      "id": "1679968",
-      "url": "https://www.yulinjue.com/activitys/1679968.html",
-      "title": "周六晚上 8-10 点，男 5+， 女 4 北交左右，",
+      "id": "1680765",
+      "url": "https://www.yulinjue.com/activitys/1680765.html",
+      "title": "朝阳酒仙桥🏸体验课",
       "date": "2026-12-05",
-      "start": "20:00",
+      "start": "21:00",
       "end": "22:00",
-      "location": "北京交通大学综合体育馆",
-      "organizer": "男 8+女 3 .5+",
-      "fee_text": "活动费用： 会员 58.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 58.00 /人",
-      "guest_price": 58.0,
+      "location": "李宁丰伟羽毛球馆",
+      "organizer": "忘不了羽球俱乐部",
+      "fee_text": "活动费用： 会员 199.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 199.00 /人",
+      "guest_price": 199.0,
       "all_guest_prices": [
-        58.0
+        199.0
       ],
       "signed": 0,
-      "capacity": 4,
+      "capacity": 3,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 32,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679873",
-      "url": "https://www.yulinjue.com/activitys/1679873.html",
-      "title": "北外周六晚上7到9 包球亚2 中高级（带身份证入校）",
-      "date": "2026-12-05",
-      "start": "19:00",
-      "end": "21:00",
-      "location": "北京外国语大学体育馆",
-      "organizer": "北外旺旺",
-      "fee_text": "活动费用： 会员 58.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 60.00 /人 | 女会员 58.00 /人\n\t\t\t\t\t\t\t\t\t\t\t女游客 59.00 /人",
-      "guest_price": 59.0,
-      "all_guest_prices": [
-        60.0,
-        59.0
-      ],
-      "signed": 11,
-      "capacity": 12,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 33,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679756",
-      "url": "https://www.yulinjue.com/activitys/1679756.html",
-      "title": "北外周六晚上7到9 包球亚2 娱乐局（带身份证入校）",
-      "date": "2026-12-05",
-      "start": "19:00",
-      "end": "21:00",
-      "location": "北京外国语大学体育馆",
-      "organizer": "北外旺旺",
-      "fee_text": "活动费用： 会员 58.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 60.00 /人 | 女会员 57.00 /人\n\t\t\t\t\t\t\t\t\t\t\t女游客 59.00 /人",
-      "guest_price": 59.0,
-      "all_guest_prices": [
-        60.0,
-        59.0
-      ],
-      "signed": 11,
-      "capacity": 12,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 34,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679591",
-      "url": "https://www.yulinjue.com/activitys/1679591.html",
-      "title": "冬雪羽毛球-周六晚7-9点中高级含球，早鸟优惠3元（刷身份证原件入校！）",
-      "date": "2026-12-05",
-      "start": "19:00",
-      "end": "21:00",
-      "location": "北京外国语大学体育馆",
-      "organizer": "冬雪羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 57.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 59.00 /人",
-      "guest_price": 59.0,
-      "all_guest_prices": [
-        59.0
-      ],
-      "signed": 10,
-      "capacity": 14,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 35,
-      "aa_type": "否"
-    },
-    {
-      "id": "1680018",
-      "url": "https://www.yulinjue.com/activitys/1680018.html",
-      "title": "固定场不取消（女双场）小馆  周六晚上7-9北交大  包球",
-      "date": "2026-12-05",
-      "start": "19:00",
-      "end": "21:00",
-      "location": "北京交通大学综合体育馆",
-      "organizer": "彩笔羽毛球",
-      "fee_text": "活动费用： 会员 .00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 .00 /人 | 女会员 59.00 /人\n\t\t\t\t\t\t\t\t\t\t\t女游客 59.00 /人",
-      "guest_price": 59.0,
-      "all_guest_prices": [
-        59.0
-      ],
-      "signed": 6,
-      "capacity": 6,
-      "status": "已满员",
-      "list_aa": false,
-      "rank": 36,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679579",
-      "url": "https://www.yulinjue.com/activitys/1679579.html",
-      "title": "冬雪羽毛球--周六晚7-9点娱乐局含球，早鸟优惠3元（刷身份证原件入校！）",
-      "date": "2026-12-05",
-      "start": "19:00",
-      "end": "21:00",
-      "location": "北京外国语大学体育馆",
-      "organizer": "冬雪羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 57.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 59.00 /人",
-      "guest_price": 59.0,
-      "all_guest_prices": [
-        59.0
-      ],
-      "signed": 4,
-      "capacity": 8,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 37,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679987",
-      "url": "https://www.yulinjue.com/activitys/1679987.html",
-      "title": "艾克斯 周六19-22混双娱乐/对抗三小时包球+免费停车🅿️免费洗澡🛀空调开放",
-      "date": "2026-12-05",
-      "start": "19:00",
-      "end": "22:00",
-      "location": "X SPACE 艾克斯运动空间",
-      "organizer": "全勤有奖",
-      "fee_text": "活动费用： 会员 60.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 60.00 /人 | 女会员 60.00 /人\n\t\t\t\t\t\t\t\t\t\t\t女游客 60.00 /人",
-      "guest_price": 60.0,
-      "all_guest_prices": [
-        60.0,
-        60.0
-      ],
-      "signed": 16,
-      "capacity": 38,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 38,
-      "aa_type": "球费AA"
-    },
-    {
-      "id": "1679642",
-      "url": "https://www.yulinjue.com/activitys/1679642.html",
-      "title": "🏸羽君同乐🏸中高手训练队",
-      "date": "2026-12-05",
-      "start": "19:00",
-      "end": "22:00",
-      "location": "橙狮中心京西体育馆",
-      "organizer": "🏸羽君同乐🏸中高手训练队",
-      "fee_text": "活动费用： 会员 55.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 60.00 /人",
-      "guest_price": 60.0,
-      "all_guest_prices": [
-        60.0
-      ],
-      "signed": 12,
-      "capacity": 35,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 39,
-      "aa_type": "否"
-    },
-    {
-      "id": "1681304",
-      "url": "https://www.yulinjue.com/activitys/1681304.html",
-      "title": "12月5日（周六） 8-10 单打排位赛（先看备注）",
-      "date": "2026-12-05",
-      "start": "20:00",
-      "end": "22:00",
-      "location": "北京科技大学羽毛球馆",
-      "organizer": "定期搞起来",
-      "fee_text": "活动费用： 会员 60.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 60.00 /人",
-      "guest_price": 60.0,
-      "all_guest_prices": [
-        60.0
-      ],
-      "signed": 11,
-      "capacity": 25,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 40,
-      "aa_type": "否"
-    },
-    {
-      "id": "1680036",
-      "url": "https://www.yulinjue.com/activitys/1680036.html",
-      "title": "羽士俱乐部中高级场活动用球YY 05",
-      "date": "2026-12-05",
-      "start": "20:00",
-      "end": "22:00",
-      "location": "暴力熊运动中心",
-      "organizer": "羽士羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 60.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 60.00 /人",
-      "guest_price": 60.0,
-      "all_guest_prices": [
-        60.0
-      ],
-      "signed": 16,
-      "capacity": 18,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 41,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679569",
-      "url": "https://www.yulinjue.com/activitys/1679569.html",
-      "title": "帕拉泽 周六20-23点群活动 尤尼克斯地胶 侧灯 西三环北洼路好停车 （成人培训班每天都有课 随到随学）球馆招募俱乐部组织者",
-      "date": "2026-12-05",
-      "start": "20:00",
-      "end": "22:00",
-      "location": "帕拉泽健体公馆",
-      "organizer": "帕拉泽羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 60.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 60.00 /人",
-      "guest_price": 60.0,
-      "all_guest_prices": [
-        60.0
-      ],
-      "signed": 10,
-      "capacity": 42,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 42,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679948",
-      "url": "https://www.yulinjue.com/activitys/1679948.html",
-      "title": "周六两小时双打yy05双向奔赴长期搭子",
-      "date": "2026-12-05",
-      "start": "20:00",
-      "end": "22:00",
-      "location": "海升篮羽体育中心",
-      "organizer": "大自信羽团",
-      "fee_text": "活动费用： 会员 60.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 60.00 /人",
-      "guest_price": 60.0,
-      "all_guest_prices": [
-        60.0
-      ],
-      "signed": 6,
-      "capacity": 6,
-      "status": "已满员",
-      "list_aa": false,
-      "rank": 43,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679912",
-      "url": "https://www.yulinjue.com/activitys/1679912.html",
-      "title": "特价周六晚8-10点🔥免费供水，包球",
-      "date": "2026-12-05",
-      "start": "20:00",
-      "end": "22:00",
-      "location": "朝阳体育馆-羽毛球馆",
-      "organizer": "青春俱乐部",
-      "fee_text": "活动费用： 会员 62.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 62.00 /人",
-      "guest_price": 62.0,
-      "all_guest_prices": [
-        62.0
-      ],
-      "signed": 8,
-      "capacity": 14,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 44,
-      "aa_type": "否"
-    },
-    {
-      "id": "1683498",
-      "url": "https://www.yulinjue.com/activitys/1683498.html",
-      "title": "中级场 新馆固定场不取消 周六晚上7-9  北交大   包球",
-      "date": "2026-12-05",
-      "start": "19:00",
-      "end": "21:00",
-      "location": "北京交通大学综合体育馆",
-      "organizer": "彩笔羽毛球",
-      "fee_text": "活动费用： 会员 64.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 64.00 /人",
-      "guest_price": 64.0,
-      "all_guest_prices": [
-        64.0
-      ],
-      "signed": 6,
-      "capacity": 6,
-      "status": "已满员",
-      "list_aa": false,
-      "rank": 45,
-      "aa_type": "否"
-    },
-    {
-      "id": "1680037",
-      "url": "https://www.yulinjue.com/activitys/1680037.html",
-      "title": "【中高3.0-4.0场】北科 晚上8-10双打包球",
-      "date": "2026-12-05",
-      "start": "20:00",
-      "end": "22:00",
-      "location": "北京科技大学羽毛球馆",
-      "organizer": "凌羽飞扬",
-      "fee_text": "活动费用： 会员 59.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 64.00 /人",
-      "guest_price": 64.0,
-      "all_guest_prices": [
-        64.0
-      ],
-      "signed": 0,
-      "capacity": 16,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 46,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679904",
-      "url": "https://www.yulinjue.com/activitys/1679904.html",
-      "title": "胜古周六7-9点（中高级-初中级）",
-      "date": "2026-12-05",
-      "start": "19:00",
-      "end": "21:00",
-      "location": "胜古体育馆（安贞店）",
-      "organizer": "平常心羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 68.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 68.00 /人 | 女会员 65.00 /人\n\t\t\t\t\t\t\t\t\t\t\t女游客 65.00 /人",
-      "guest_price": 65.0,
-      "all_guest_prices": [
-        68.0,
-        65.0
-      ],
-      "signed": 15,
-      "capacity": 19,
-      "status": "报名替补",
-      "list_aa": false,
-      "rank": 47,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679734",
-      "url": "https://www.yulinjue.com/activitys/1679734.html",
-      "title": "糖糖羽毛球俱乐部（用球YY05）",
-      "date": "2026-12-05",
-      "start": "19:00",
-      "end": "21:00",
-      "location": "东丽温泉家园羽毛球馆",
-      "organizer": "糖糖羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 58.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 65.00 /人",
-      "guest_price": 65.0,
-      "all_guest_prices": [
-        65.0
-      ],
-      "signed": 3,
-      "capacity": 27,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 48,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679947",
-      "url": "https://www.yulinjue.com/activitys/1679947.html",
-      "title": "超级秀场🌈羽球公社俱乐部🔥周六晚场7-9/8-10/7-10点VIP体验",
-      "date": "2026-12-05",
-      "start": "19:00",
-      "end": "22:00",
-      "location": "SUPERBOX超级秀场·篮球羽毛球(北京五棵松大成路店)",
-      "organizer": "北京羽球公社俱乐部",
-      "fee_text": "活动费用： 会员 65.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 65.00 /人",
-      "guest_price": 65.0,
-      "all_guest_prices": [
-        65.0
-      ],
-      "signed": 34,
-      "capacity": 64,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 49,
-      "aa_type": "否"
-    },
-    {
-      "id": "1679536",
-      "url": "https://www.yulinjue.com/activitys/1679536.html",
-      "title": "周六浪羽胜达中高级活动",
-      "date": "2026-12-05",
-      "start": "20:00",
-      "end": "22:00",
-      "location": "胜达体育中心",
-      "organizer": "浪羽俱乐部",
-      "fee_text": "活动费用： 会员 60.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 65.00 /人 | 女会员 60.00 /人\n\t\t\t\t\t\t\t\t\t\t\t女游客 65.00 /人",
-      "guest_price": 65.0,
-      "all_guest_prices": [
-        65.0,
-        65.0
-      ],
-      "signed": 11,
-      "capacity": 24,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 50,
+      "rank": 2,
       "aa_type": "否"
     },
     {
@@ -1095,27 +70,6 @@
       "status": "正在报名",
       "list_aa": false,
       "rank": 1,
-      "aa_type": "否"
-    },
-    {
-      "id": "1680650",
-      "url": "https://www.yulinjue.com/activitys/1680650.html",
-      "title": "巩华新村福利羽毛球，下午2/5；15元包球（训练级用球）",
-      "date": "2026-12-06",
-      "start": "13:00",
-      "end": "16:00",
-      "location": "巩华新村",
-      "organizer": "巩华新村羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 15.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 15.00 /人",
-      "guest_price": 15.0,
-      "all_guest_prices": [
-        15.0
-      ],
-      "signed": 0,
-      "capacity": 22,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 2,
       "aa_type": "否"
     },
     {
@@ -1136,7 +90,7 @@
       "capacity": 25,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 3,
+      "rank": 2,
       "aa_type": "否"
     },
     {
@@ -1153,11 +107,11 @@
       "all_guest_prices": [
         20.0
       ],
-      "signed": 13,
-      "capacity": 24,
+      "signed": 18,
+      "capacity": 30,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 4,
+      "rank": 3,
       "aa_type": "否"
     },
     {
@@ -1174,11 +128,11 @@
       "all_guest_prices": [
         20.0
       ],
-      "signed": 1,
+      "signed": 2,
       "capacity": 42,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 5,
+      "rank": 4,
       "aa_type": "否"
     },
     {
@@ -1199,7 +153,7 @@
       "capacity": 6,
       "status": "已满员",
       "list_aa": false,
-      "rank": 6,
+      "rank": 5,
       "aa_type": "否"
     },
     {
@@ -1216,11 +170,11 @@
       "all_guest_prices": [
         25.0
       ],
-      "signed": 27,
-      "capacity": 32,
+      "signed": 30,
+      "capacity": 40,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 7,
+      "rank": 6,
       "aa_type": "否"
     },
     {
@@ -1238,10 +192,10 @@
         25.0
       ],
       "signed": 9,
-      "capacity": 30,
+      "capacity": 36,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 8,
+      "rank": 7,
       "aa_type": "否"
     },
     {
@@ -1263,7 +217,7 @@
       "capacity": 32,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 9,
+      "rank": 8,
       "aa_type": "球费AA"
     },
     {
@@ -1285,7 +239,7 @@
       "capacity": 18,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 10,
+      "rank": 9,
       "aa_type": "否"
     },
     {
@@ -1306,28 +260,7 @@
       "capacity": 8,
       "status": "报名替补",
       "list_aa": false,
-      "rank": 11,
-      "aa_type": "否"
-    },
-    {
-      "id": "1680633",
-      "url": "https://www.yulinjue.com/activitys/1680633.html",
-      "title": "【工学院】早场晨练周日上午8-10",
-      "date": "2026-12-06",
-      "start": "08:00",
-      "end": "10:00",
-      "location": "首钢工学院公共实训基地",
-      "organizer": "西羽汇",
-      "fee_text": "活动费用： 会员 25.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 25.00 /人",
-      "guest_price": 25.0,
-      "all_guest_prices": [
-        25.0
-      ],
-      "signed": 0,
-      "capacity": 20,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 12,
+      "rank": 10,
       "aa_type": "否"
     },
     {
@@ -1349,7 +282,7 @@
       "capacity": 18,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 13,
+      "rank": 11,
       "aa_type": "否"
     },
     {
@@ -1366,11 +299,11 @@
       "all_guest_prices": [
         25.0
       ],
-      "signed": 4,
-      "capacity": 12,
+      "signed": 11,
+      "capacity": 18,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 14,
+      "rank": 12,
       "aa_type": "否"
     },
     {
@@ -1391,7 +324,7 @@
       "capacity": 36,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 15,
+      "rank": 13,
       "aa_type": "否"
     },
     {
@@ -1412,7 +345,7 @@
       "capacity": 24,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 16,
+      "rank": 14,
       "aa_type": "否"
     },
     {
@@ -1433,7 +366,7 @@
       "capacity": 18,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 17,
+      "rank": 15,
       "aa_type": "否"
     },
     {
@@ -1455,7 +388,7 @@
       "capacity": 42,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 18,
+      "rank": 16,
       "aa_type": "否"
     },
     {
@@ -1476,7 +409,7 @@
       "capacity": 20,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 19,
+      "rank": 17,
       "aa_type": "否"
     },
     {
@@ -1494,11 +427,11 @@
         30.0,
         29.0
       ],
-      "signed": 32,
+      "signed": 37,
       "capacity": 51,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 20,
+      "rank": 18,
       "aa_type": "否"
     },
     {
@@ -1520,7 +453,29 @@
       "capacity": 15,
       "status": "报名替补",
       "list_aa": false,
-      "rank": 21,
+      "rank": 19,
+      "aa_type": "否"
+    },
+    {
+      "id": "1680447",
+      "url": "https://www.yulinjue.com/activitys/1680447.html",
+      "title": "奥森天羿周日晨练场（7-8）",
+      "date": "2026-12-06",
+      "start": "07:00",
+      "end": "08:00",
+      "location": "奥森南园羽毛球馆",
+      "organizer": "天羿羽毛球俱乐部",
+      "fee_text": "活动费用： 会员 29.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 32.00 /人 | 女会员 26.00 /人\n\t\t\t\t\t\t\t\t\t\t\t女游客 29.00 /人",
+      "guest_price": 29.0,
+      "all_guest_prices": [
+        32.0,
+        29.0
+      ],
+      "signed": 10,
+      "capacity": 15,
+      "status": "报名替补",
+      "list_aa": false,
+      "rank": 20,
       "aa_type": "否"
     },
     {
@@ -1540,6 +495,27 @@
       ],
       "signed": 8,
       "capacity": 16,
+      "status": "正在报名",
+      "list_aa": false,
+      "rank": 21,
+      "aa_type": "否"
+    },
+    {
+      "id": "1680597",
+      "url": "https://www.yulinjue.com/activitys/1680597.html",
+      "title": "免费停车，周日上午9:00-11:50门票29，球A，",
+      "date": "2026-12-06",
+      "start": "09:00",
+      "end": "11:50",
+      "location": "领动羽毛球馆(三一产业园店)",
+      "organizer": "领动羽毛球俱乐部",
+      "fee_text": "活动费用： 会员 25.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 29.00 /人",
+      "guest_price": 29.0,
+      "all_guest_prices": [
+        29.0
+      ],
+      "signed": 0,
+      "capacity": 18,
       "status": "正在报名",
       "list_aa": false,
       "rank": 22,
@@ -1624,7 +600,7 @@
         33.0,
         30.0
       ],
-      "signed": 11,
+      "signed": 12,
       "capacity": 31,
       "status": "正在报名",
       "list_aa": false,
@@ -1667,7 +643,7 @@
       "all_guest_prices": [
         30.0
       ],
-      "signed": 10,
+      "signed": 16,
       "capacity": 20,
       "status": "正在报名",
       "list_aa": false,
@@ -1739,48 +715,6 @@
       "aa_type": "否"
     },
     {
-      "id": "1680449",
-      "url": "https://www.yulinjue.com/activitys/1680449.html",
-      "title": "启航俱乐部普通场活动25～30元",
-      "date": "2026-12-06",
-      "start": "19:00",
-      "end": "22:00",
-      "location": "启航羽毛球馆",
-      "organizer": "启航华彩羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 .00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 30.00 /人",
-      "guest_price": 30.0,
-      "all_guest_prices": [
-        30.0
-      ],
-      "signed": 0,
-      "capacity": 24,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 32,
-      "aa_type": "否"
-    },
-    {
-      "id": "1680449",
-      "url": "https://www.yulinjue.com/activitys/1680449.html",
-      "title": "启航俱乐部普通场活动25～30元",
-      "date": "2026-12-06",
-      "start": "19:00",
-      "end": "22:00",
-      "location": "启航羽毛球馆",
-      "organizer": "启航华彩羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 .00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 30.00 /人",
-      "guest_price": 30.0,
-      "all_guest_prices": [
-        30.0
-      ],
-      "signed": 0,
-      "capacity": 24,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 33,
-      "aa_type": "否"
-    },
-    {
       "id": "1680442",
       "url": "https://www.yulinjue.com/activitys/1680442.html",
       "title": "胜达体育周日晚不限水平娱乐局",
@@ -1794,11 +728,11 @@
       "all_guest_prices": [
         30.0
       ],
-      "signed": 13,
+      "signed": 16,
       "capacity": 30,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 34,
+      "rank": 32,
       "aa_type": "否"
     },
     {
@@ -1819,7 +753,7 @@
       "capacity": 24,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 35,
+      "rank": 33,
       "aa_type": "否"
     },
     {
@@ -1837,11 +771,11 @@
         33.0,
         31.0
       ],
-      "signed": 3,
+      "signed": 4,
       "capacity": 18,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 36,
+      "rank": 34,
       "aa_type": "否"
     },
     {
@@ -1863,7 +797,7 @@
       "capacity": 6,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 37,
+      "rank": 35,
       "aa_type": "球费AA"
     },
     {
@@ -1885,91 +819,49 @@
       "capacity": 19,
       "status": "正在报名",
       "list_aa": false,
+      "rank": 36,
+      "aa_type": "否"
+    },
+    {
+      "id": "1680662",
+      "url": "https://www.yulinjue.com/activitys/1680662.html",
+      "title": "巩华新村福利羽毛球33元包球yy05三小时",
+      "date": "2026-12-06",
+      "start": "14:00",
+      "end": "17:00",
+      "location": "天华体育俱乐部",
+      "organizer": "巩华新村羽毛球俱乐部",
+      "fee_text": "活动费用： 会员 33.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 33.00 /人",
+      "guest_price": 33.0,
+      "all_guest_prices": [
+        33.0
+      ],
+      "signed": 0,
+      "capacity": 19,
+      "status": "正在报名",
+      "list_aa": false,
+      "rank": 37,
+      "aa_type": "否"
+    },
+    {
+      "id": "1680266",
+      "url": "https://www.yulinjue.com/activitys/1680266.html",
+      "title": "【房山长阳小熊羽球】【专业龙骨地板-新馆特惠周自备球】【免费停车】下午5-7点周日",
+      "date": "2026-12-06",
+      "start": "17:00",
+      "end": "19:00",
+      "location": "小熊羽毛球馆",
+      "organizer": "羽乐人生",
+      "fee_text": "活动费用： 会员 29.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 33.00 /人",
+      "guest_price": 33.0,
+      "all_guest_prices": [
+        33.0
+      ],
+      "signed": 4,
+      "capacity": 24,
+      "status": "正在报名",
+      "list_aa": false,
       "rank": 38,
-      "aa_type": "否"
-    },
-    {
-      "id": "1680662",
-      "url": "https://www.yulinjue.com/activitys/1680662.html",
-      "title": "巩华新村福利羽毛球33元包球yy05三小时",
-      "date": "2026-12-06",
-      "start": "14:00",
-      "end": "17:00",
-      "location": "天华体育俱乐部",
-      "organizer": "巩华新村羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 33.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 33.00 /人",
-      "guest_price": 33.0,
-      "all_guest_prices": [
-        33.0
-      ],
-      "signed": 0,
-      "capacity": 19,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 39,
-      "aa_type": "否"
-    },
-    {
-      "id": "1680662",
-      "url": "https://www.yulinjue.com/activitys/1680662.html",
-      "title": "巩华新村福利羽毛球33元包球yy05三小时",
-      "date": "2026-12-06",
-      "start": "14:00",
-      "end": "17:00",
-      "location": "天华体育俱乐部",
-      "organizer": "巩华新村羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 33.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 33.00 /人",
-      "guest_price": 33.0,
-      "all_guest_prices": [
-        33.0
-      ],
-      "signed": 0,
-      "capacity": 19,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 40,
-      "aa_type": "否"
-    },
-    {
-      "id": "1680266",
-      "url": "https://www.yulinjue.com/activitys/1680266.html",
-      "title": "【房山长阳小熊羽球】【专业龙骨地板-新馆特惠周自备球】【免费停车】下午5-7点周日",
-      "date": "2026-12-06",
-      "start": "17:00",
-      "end": "19:00",
-      "location": "小熊羽毛球馆",
-      "organizer": "羽乐人生",
-      "fee_text": "活动费用： 会员 29.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 33.00 /人",
-      "guest_price": 33.0,
-      "all_guest_prices": [
-        33.0
-      ],
-      "signed": 4,
-      "capacity": 24,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 41,
-      "aa_type": "否"
-    },
-    {
-      "id": "1680266",
-      "url": "https://www.yulinjue.com/activitys/1680266.html",
-      "title": "【房山长阳小熊羽球】【专业龙骨地板-新馆特惠周自备球】【免费停车】下午5-7点周日",
-      "date": "2026-12-06",
-      "start": "17:00",
-      "end": "19:00",
-      "location": "小熊羽毛球馆",
-      "organizer": "羽乐人生",
-      "fee_text": "活动费用： 会员 29.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 33.00 /人",
-      "guest_price": 33.0,
-      "all_guest_prices": [
-        33.0
-      ],
-      "signed": 4,
-      "capacity": 24,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 42,
       "aa_type": "否"
     },
     {
@@ -1990,7 +882,7 @@
       "capacity": 18,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 43,
+      "rank": 39,
       "aa_type": "否"
     },
     {
@@ -2007,11 +899,11 @@
       "all_guest_prices": [
         35.0
       ],
-      "signed": 11,
+      "signed": 14,
       "capacity": 14,
-      "status": "正在报名",
+      "status": "已满员",
       "list_aa": false,
-      "rank": 44,
+      "rank": 40,
       "aa_type": "球费AA"
     },
     {
@@ -2032,7 +924,28 @@
       "capacity": 6,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 45,
+      "rank": 41,
+      "aa_type": "否"
+    },
+    {
+      "id": "1680490",
+      "url": "https://www.yulinjue.com/activitys/1680490.html",
+      "title": "免费停车提前报备。免费淋浴，畅打模式",
+      "date": "2026-12-06",
+      "start": "07:00",
+      "end": "10:00",
+      "location": "北京农业职业学院国际教育学院",
+      "organizer": "东羽体育羽毛球俱乐部",
+      "fee_text": "活动费用： 会员 35.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 35.00 /人",
+      "guest_price": 35.0,
+      "all_guest_prices": [
+        35.0
+      ],
+      "signed": 0,
+      "capacity": 12,
+      "status": "正在报名",
+      "list_aa": false,
+      "rank": 42,
       "aa_type": "否"
     },
     {
@@ -2049,11 +962,11 @@
       "all_guest_prices": [
         35.0
       ],
-      "signed": 7,
-      "capacity": 13,
+      "signed": 8,
+      "capacity": 19,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 46,
+      "rank": 43,
       "aa_type": "否"
     },
     {
@@ -2070,11 +983,11 @@
       "all_guest_prices": [
         35.0
       ],
-      "signed": 2,
+      "signed": 4,
       "capacity": 13,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 47,
+      "rank": 44,
       "aa_type": "否"
     },
     {
@@ -2096,7 +1009,7 @@
       "capacity": 32,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 48,
+      "rank": 45,
       "aa_type": "球费AA"
     },
     {
@@ -2117,7 +1030,7 @@
       "capacity": 10,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 49,
+      "rank": 46,
       "aa_type": "否"
     },
     {
@@ -2139,28 +1052,70 @@
       "capacity": 32,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 50,
+      "rank": 47,
       "aa_type": "球费AA"
     },
     {
-      "id": "1680972",
-      "url": "https://www.yulinjue.com/activitys/1680972.html",
-      "title": "京旺羽毛球俱乐部-早场",
-      "date": "2026-12-07",
-      "start": "07:30",
-      "end": "10:30",
-      "location": "京旺家园体育馆",
-      "organizer": "京旺羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 9.90 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 9.90 /人",
-      "guest_price": 9.9,
+      "id": "1680144",
+      "url": "https://www.yulinjue.com/activitys/1680144.html",
+      "title": "后飒羽球社",
+      "date": "2026-12-06",
+      "start": "16:00",
+      "end": "18:00",
+      "location": "赛点羽速体育(后沙峪店)",
+      "organizer": "后飒羽球社",
+      "fee_text": "活动费用： 会员 36.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 36.00 /人",
+      "guest_price": 36.0,
       "all_guest_prices": [
-        9.9
+        36.0
       ],
-      "signed": 0,
-      "capacity": 22,
+      "signed": 15,
+      "capacity": 18,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 1,
+      "rank": 48,
+      "aa_type": "否"
+    },
+    {
+      "id": "1680260",
+      "url": "https://www.yulinjue.com/activitys/1680260.html",
+      "title": "羽之道早 8-10 /7-10 点",
+      "date": "2026-12-06",
+      "start": "07:00",
+      "end": "10:00",
+      "location": "羽之道羽毛球馆",
+      "organizer": "亮羽🏸俱乐部",
+      "fee_text": "活动费用： 会员 35.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 37.00 /人",
+      "guest_price": 37.0,
+      "all_guest_prices": [
+        37.0
+      ],
+      "signed": 18,
+      "capacity": 28,
+      "status": "正在报名",
+      "list_aa": false,
+      "rank": 49,
+      "aa_type": "否"
+    },
+    {
+      "id": "1680202",
+      "url": "https://www.yulinjue.com/activitys/1680202.html",
+      "title": "朝来羽毛球馆晨练场",
+      "date": "2026-12-06",
+      "start": "07:00",
+      "end": "10:00",
+      "location": "朝来羽毛球馆",
+      "organizer": "朝来羽毛球俱乐部",
+      "fee_text": "活动费用： 会员 33.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 37.00 /人",
+      "guest_price": 37.0,
+      "all_guest_prices": [
+        37.0
+      ],
+      "signed": 29,
+      "capacity": 36,
+      "status": "正在报名",
+      "list_aa": false,
+      "rank": 50,
       "aa_type": "否"
     },
     {
@@ -2179,6 +1134,27 @@
       ],
       "signed": 0,
       "capacity": 30,
+      "status": "正在报名",
+      "list_aa": false,
+      "rank": 1,
+      "aa_type": "否"
+    },
+    {
+      "id": "1680908",
+      "url": "https://www.yulinjue.com/activitys/1680908.html",
+      "title": "旭日星空羽毛球-关庄俱乐部",
+      "date": "2026-12-07",
+      "start": "09:00",
+      "end": "11:55",
+      "location": "旭日星空羽毛球馆（关庄店）",
+      "organizer": "旭日星空羽毛球-关庄俱乐部",
+      "fee_text": "活动费用： 会员 12.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 12.00 /人",
+      "guest_price": 12.0,
+      "all_guest_prices": [
+        12.0
+      ],
+      "signed": 1,
+      "capacity": 32,
       "status": "正在报名",
       "list_aa": false,
       "rank": 2,
@@ -2219,11 +1195,32 @@
       "all_guest_prices": [
         13.88
       ],
-      "signed": 0,
+      "signed": 1,
       "capacity": 36,
       "status": "正在报名",
       "list_aa": false,
       "rank": 4,
+      "aa_type": "否"
+    },
+    {
+      "id": "1680997",
+      "url": "https://www.yulinjue.com/activitys/1680997.html",
+      "title": "启航工作日晨练活动8-11会员单次8.88元",
+      "date": "2026-12-07",
+      "start": "08:00",
+      "end": "11:00",
+      "location": "启航羽毛球馆",
+      "organizer": "启航华彩羽毛球俱乐部",
+      "fee_text": "活动费用： 会员 .00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 13.88 /人",
+      "guest_price": 13.88,
+      "all_guest_prices": [
+        13.88
+      ],
+      "signed": 1,
+      "capacity": 36,
+      "status": "正在报名",
+      "list_aa": false,
+      "rank": 5,
       "aa_type": "否"
     },
     {
@@ -2244,7 +1241,7 @@
       "capacity": 42,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 5,
+      "rank": 6,
       "aa_type": "否"
     },
     {
@@ -2265,7 +1262,7 @@
       "capacity": 26,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 6,
+      "rank": 7,
       "aa_type": "否"
     },
     {
@@ -2286,7 +1283,7 @@
       "capacity": 37,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 7,
+      "rank": 8,
       "aa_type": "否"
     },
     {
@@ -2307,7 +1304,7 @@
       "capacity": 22,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 8,
+      "rank": 9,
       "aa_type": "否"
     },
     {
@@ -2326,27 +1323,6 @@
       ],
       "signed": 9,
       "capacity": 28,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 9,
-      "aa_type": "否"
-    },
-    {
-      "id": "1681241",
-      "url": "https://www.yulinjue.com/activitys/1681241.html",
-      "title": "巩华新村福利羽毛球，下午2/5；15元包球（训练级用球）",
-      "date": "2026-12-07",
-      "start": "13:00",
-      "end": "16:00",
-      "location": "巩华新村",
-      "organizer": "巩华新村羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 15.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 15.00 /人",
-      "guest_price": 15.0,
-      "all_guest_prices": [
-        15.0
-      ],
-      "signed": 0,
-      "capacity": 22,
       "status": "正在报名",
       "list_aa": false,
       "rank": 10,
@@ -2374,66 +1350,24 @@
       "aa_type": "否"
     },
     {
-      "id": "1681148",
-      "url": "https://www.yulinjue.com/activitys/1681148.html",
-      "title": "大屯动力厂午后局【室内已供暖】",
+      "id": "1681156",
+      "url": "https://www.yulinjue.com/activitys/1681156.html",
+      "title": "旭日星空羽毛球-关庄俱乐部下午休闲局",
       "date": "2026-12-07",
-      "start": "13:00",
-      "end": "16:00",
-      "location": "威克多·大屯动力厂(西门)",
-      "organizer": "羽薇",
+      "start": "14:00",
+      "end": "16:50",
+      "location": "旭日星空羽毛球馆（关庄店）",
+      "organizer": "旭日星空羽毛球-关庄俱乐部",
       "fee_text": "活动费用： 会员 15.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 15.00 /人",
       "guest_price": 15.0,
       "all_guest_prices": [
         15.0
       ],
       "signed": 0,
-      "capacity": 42,
+      "capacity": 36,
       "status": "正在报名",
       "list_aa": false,
       "rank": 12,
-      "aa_type": "否"
-    },
-    {
-      "id": "1681156",
-      "url": "https://www.yulinjue.com/activitys/1681156.html",
-      "title": "旭日星空羽毛球-关庄俱乐部下午休闲局",
-      "date": "2026-12-07",
-      "start": "14:00",
-      "end": "16:50",
-      "location": "旭日星空羽毛球馆（关庄店）",
-      "organizer": "旭日星空羽毛球-关庄俱乐部",
-      "fee_text": "活动费用： 会员 15.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 15.00 /人",
-      "guest_price": 15.0,
-      "all_guest_prices": [
-        15.0
-      ],
-      "signed": 0,
-      "capacity": 36,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 13,
-      "aa_type": "否"
-    },
-    {
-      "id": "1681156",
-      "url": "https://www.yulinjue.com/activitys/1681156.html",
-      "title": "旭日星空羽毛球-关庄俱乐部下午休闲局",
-      "date": "2026-12-07",
-      "start": "14:00",
-      "end": "16:50",
-      "location": "旭日星空羽毛球馆（关庄店）",
-      "organizer": "旭日星空羽毛球-关庄俱乐部",
-      "fee_text": "活动费用： 会员 15.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 15.00 /人",
-      "guest_price": 15.0,
-      "all_guest_prices": [
-        15.0
-      ],
-      "signed": 0,
-      "capacity": 36,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 14,
       "aa_type": "否"
     },
     {
@@ -2454,7 +1388,7 @@
       "capacity": 24,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 15,
+      "rank": 13,
       "aa_type": "否"
     },
     {
@@ -2475,7 +1409,7 @@
       "capacity": 12,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 16,
+      "rank": 14,
       "aa_type": "否"
     },
     {
@@ -2496,7 +1430,7 @@
       "capacity": 20,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 17,
+      "rank": 15,
       "aa_type": "否"
     },
     {
@@ -2517,7 +1451,7 @@
       "capacity": 20,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 18,
+      "rank": 16,
       "aa_type": "否"
     },
     {
@@ -2538,7 +1472,7 @@
       "capacity": 36,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 19,
+      "rank": 17,
       "aa_type": "否"
     },
     {
@@ -2559,7 +1493,7 @@
       "capacity": 36,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 20,
+      "rank": 18,
       "aa_type": "否"
     },
     {
@@ -2580,7 +1514,7 @@
       "capacity": 12,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 21,
+      "rank": 19,
       "aa_type": "否"
     },
     {
@@ -2601,29 +1535,8 @@
       "capacity": 24,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 22,
+      "rank": 20,
       "aa_type": "球费AA"
-    },
-    {
-      "id": "1681039",
-      "url": "https://www.yulinjue.com/activitys/1681039.html",
-      "title": "京旺羽毛球俱乐部-下午场（不含球）",
-      "date": "2026-12-07",
-      "start": "14:00",
-      "end": "16:00",
-      "location": "京旺家园体育馆",
-      "organizer": "京旺羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 19.90 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 19.90 /人",
-      "guest_price": 19.9,
-      "all_guest_prices": [
-        19.9
-      ],
-      "signed": 2,
-      "capacity": 22,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 23,
-      "aa_type": "否"
     },
     {
       "id": "1681006",
@@ -2643,7 +1556,7 @@
       "capacity": 25,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 24,
+      "rank": 21,
       "aa_type": "否"
     },
     {
@@ -2664,7 +1577,7 @@
       "capacity": 20,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 25,
+      "rank": 22,
       "aa_type": "否"
     },
     {
@@ -2685,49 +1598,7 @@
       "capacity": 14,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 26,
-      "aa_type": "否"
-    },
-    {
-      "id": "1681206",
-      "url": "https://www.yulinjue.com/activitys/1681206.html",
-      "title": "国家体育馆快乐约球^O^9-12，12-14，14-17，20-22",
-      "date": "2026-12-07",
-      "start": "09:00",
-      "end": "22:00",
-      "location": "国家体育馆",
-      "organizer": "北京呼风唤羽俱乐部",
-      "fee_text": "活动费用： 会员 20.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 20.00 /人",
-      "guest_price": 20.0,
-      "all_guest_prices": [
-        20.0
-      ],
-      "signed": 2,
-      "capacity": 60,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 27,
-      "aa_type": "否"
-    },
-    {
-      "id": "1681206",
-      "url": "https://www.yulinjue.com/activitys/1681206.html",
-      "title": "国家体育馆快乐约球^O^9-12，12-14，14-17，20-22",
-      "date": "2026-12-07",
-      "start": "09:00",
-      "end": "22:00",
-      "location": "国家体育馆",
-      "organizer": "北京呼风唤羽俱乐部",
-      "fee_text": "活动费用： 会员 20.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 20.00 /人",
-      "guest_price": 20.0,
-      "all_guest_prices": [
-        20.0
-      ],
-      "signed": 2,
-      "capacity": 60,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 28,
+      "rank": 23,
       "aa_type": "否"
     },
     {
@@ -2748,7 +1619,7 @@
       "capacity": 14,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 29,
+      "rank": 24,
       "aa_type": "否"
     },
     {
@@ -2769,7 +1640,7 @@
       "capacity": 12,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 30,
+      "rank": 25,
       "aa_type": "否"
     },
     {
@@ -2790,7 +1661,7 @@
       "capacity": 18,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 31,
+      "rank": 26,
       "aa_type": "否"
     },
     {
@@ -2811,7 +1682,7 @@
       "capacity": 12,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 32,
+      "rank": 27,
       "aa_type": "球费AA"
     },
     {
@@ -2832,7 +1703,7 @@
       "capacity": 15,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 33,
+      "rank": 28,
       "aa_type": "否"
     },
     {
@@ -2854,7 +1725,7 @@
       "capacity": 60,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 34,
+      "rank": 29,
       "aa_type": "否"
     },
     {
@@ -2875,7 +1746,28 @@
       "capacity": 24,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 35,
+      "rank": 30,
+      "aa_type": "否"
+    },
+    {
+      "id": "1681163",
+      "url": "https://www.yulinjue.com/activitys/1681163.html",
+      "title": "停车免费，提前报备车牌号，免费热水",
+      "date": "2026-12-07",
+      "start": "07:00",
+      "end": "12:00",
+      "location": "北京农业职业学院国际教育学院",
+      "organizer": "东羽体育羽毛球俱乐部",
+      "fee_text": "活动费用： 会员 20.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 25.00 /人",
+      "guest_price": 25.0,
+      "all_guest_prices": [
+        25.0
+      ],
+      "signed": 1,
+      "capacity": 18,
+      "status": "正在报名",
+      "list_aa": false,
+      "rank": 31,
       "aa_type": "否"
     },
     {
@@ -2896,7 +1788,7 @@
       "capacity": 28,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 36,
+      "rank": 32,
       "aa_type": "否"
     },
     {
@@ -2917,7 +1809,7 @@
       "capacity": 38,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 37,
+      "rank": 33,
       "aa_type": "否"
     },
     {
@@ -2938,7 +1830,7 @@
       "capacity": 10,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 38,
+      "rank": 34,
       "aa_type": "否"
     },
     {
@@ -2959,7 +1851,7 @@
       "capacity": 24,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 39,
+      "rank": 35,
       "aa_type": "球费AA"
     },
     {
@@ -2980,7 +1872,7 @@
       "capacity": 24,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 40,
+      "rank": 36,
       "aa_type": "否"
     },
     {
@@ -3001,71 +1893,7 @@
       "capacity": 16,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 41,
-      "aa_type": "否"
-    },
-    {
-      "id": "1680927",
-      "url": "https://www.yulinjue.com/activitys/1680927.html",
-      "title": "【房山长阳小熊羽球】【专业龙骨地板-新馆特惠周晚场不含球】【免费停车】晚6-8点周1",
-      "date": "2026-12-07",
-      "start": "18:00",
-      "end": "20:00",
-      "location": "小熊羽毛球馆",
-      "organizer": "羽乐人生",
-      "fee_text": "活动费用： 会员 23.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 25.00 /人",
-      "guest_price": 25.0,
-      "all_guest_prices": [
-        25.0
-      ],
-      "signed": 4,
-      "capacity": 24,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 42,
-      "aa_type": "否"
-    },
-    {
-      "id": "1680927",
-      "url": "https://www.yulinjue.com/activitys/1680927.html",
-      "title": "【房山长阳小熊羽球】【专业龙骨地板-新馆特惠周晚场不含球】【免费停车】晚6-8点周1",
-      "date": "2026-12-07",
-      "start": "18:00",
-      "end": "20:00",
-      "location": "小熊羽毛球馆",
-      "organizer": "羽乐人生",
-      "fee_text": "活动费用： 会员 23.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 25.00 /人",
-      "guest_price": 25.0,
-      "all_guest_prices": [
-        25.0
-      ],
-      "signed": 4,
-      "capacity": 24,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 43,
-      "aa_type": "否"
-    },
-    {
-      "id": "1681121",
-      "url": "https://www.yulinjue.com/activitys/1681121.html",
-      "title": "启航俱乐部周一普通场活动20～30元",
-      "date": "2026-12-07",
-      "start": "19:30",
-      "end": "22:00",
-      "location": "启航羽毛球馆",
-      "organizer": "启航华彩羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 .00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 30.00 /人 | 女会员 .00 /人\n\t\t\t\t\t\t\t\t\t\t\t女游客 25.00 /人",
-      "guest_price": 25.0,
-      "all_guest_prices": [
-        30.0,
-        25.0
-      ],
-      "signed": 0,
-      "capacity": 25,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 44,
+      "rank": 37,
       "aa_type": "否"
     },
     {
@@ -3086,7 +1914,7 @@
       "capacity": 16,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 45,
+      "rank": 38,
       "aa_type": "球费AA"
     },
     {
@@ -3107,7 +1935,7 @@
       "capacity": 38,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 46,
+      "rank": 39,
       "aa_type": "否"
     },
     {
@@ -3129,7 +1957,50 @@
       "capacity": 20,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 47,
+      "rank": 40,
+      "aa_type": "否"
+    },
+    {
+      "id": "1681088",
+      "url": "https://www.yulinjue.com/activitys/1681088.html",
+      "title": "昌盛大厦，欢乐畅打，报名三次可成会员（不含球）",
+      "date": "2026-12-07",
+      "start": "09:00",
+      "end": "11:00",
+      "location": "昌盛大厦",
+      "organizer": "璀璨世纪羽毛球学院",
+      "fee_text": "活动费用： 会员 28.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 30.00 /人 | 女会员 26.00 /人\n\t\t\t\t\t\t\t\t\t\t\t女游客 28.00 /人",
+      "guest_price": 28.0,
+      "all_guest_prices": [
+        30.0,
+        28.0
+      ],
+      "signed": 0,
+      "capacity": 20,
+      "status": "正在报名",
+      "list_aa": false,
+      "rank": 41,
+      "aa_type": "否"
+    },
+    {
+      "id": "1681203",
+      "url": "https://www.yulinjue.com/activitys/1681203.html",
+      "title": "周一晚场，门票25元，A球",
+      "date": "2026-12-07",
+      "start": "18:00",
+      "end": "21:00",
+      "location": "领动羽毛球馆(三一产业园店)",
+      "organizer": "领动羽毛球俱乐部",
+      "fee_text": "活动费用： 会员 25.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 28.00 /人",
+      "guest_price": 28.0,
+      "all_guest_prices": [
+        28.0
+      ],
+      "signed": 0,
+      "capacity": 20,
+      "status": "正在报名",
+      "list_aa": false,
+      "rank": 42,
       "aa_type": "否"
     },
     {
@@ -3151,7 +2022,7 @@
       "capacity": 60,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 48,
+      "rank": 43,
       "aa_type": "否"
     },
     {
@@ -3173,7 +2044,7 @@
       "capacity": 16,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 49,
+      "rank": 44,
       "aa_type": "否"
     },
     {
@@ -3194,28 +2065,112 @@
       "capacity": 76,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 50,
+      "rank": 45,
       "aa_type": "球费AA"
     },
     {
-      "id": "1681507",
-      "url": "https://www.yulinjue.com/activitys/1681507.html",
-      "title": "京旺羽毛球俱乐部-早场",
-      "date": "2026-12-08",
-      "start": "07:30",
-      "end": "10:30",
-      "location": "京旺家园体育馆",
-      "organizer": "京旺羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 9.90 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 9.90 /人",
-      "guest_price": 9.9,
+      "id": "1680965",
+      "url": "https://www.yulinjue.com/activitys/1680965.html",
+      "title": "胜古二楼晨练（中高级）10-12（包球）",
+      "date": "2026-12-07",
+      "start": "10:00",
+      "end": "12:00",
+      "location": "胜古体育馆（安贞店）",
+      "organizer": "羽林飞仙",
+      "fee_text": "活动费用： 会员 29.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 29.00 /人",
+      "guest_price": 29.0,
       "all_guest_prices": [
-        9.9
+        29.0
       ],
-      "signed": 0,
-      "capacity": 22,
+      "signed": 1,
+      "capacity": 12,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 1,
+      "rank": 46,
+      "aa_type": "否"
+    },
+    {
+      "id": "1681192",
+      "url": "https://www.yulinjue.com/activitys/1681192.html",
+      "title": "❤动客空间（马甸）❤周一下午畅打场1-4优惠会员价29.9元 AA球费yy05",
+      "date": "2026-12-07",
+      "start": "13:00",
+      "end": "16:00",
+      "location": "动客空间(马甸)体育文化中心",
+      "organizer": "❤静静❤羽球俱乐部",
+      "fee_text": "活动费用： 会员 29.90 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 29.90 /人",
+      "guest_price": 29.9,
+      "all_guest_prices": [
+        29.9
+      ],
+      "signed": 4,
+      "capacity": 30,
+      "status": "正在报名",
+      "list_aa": false,
+      "rank": 47,
+      "aa_type": "球费AA"
+    },
+    {
+      "id": "1681244",
+      "url": "https://www.yulinjue.com/activitys/1681244.html",
+      "title": "海升晨练",
+      "date": "2026-12-07",
+      "start": "07:00",
+      "end": "08:30",
+      "location": "海升篮羽体育中心",
+      "organizer": "海升晨练俱乐部",
+      "fee_text": "活动费用： 会员 25.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 30.00 /人",
+      "guest_price": 30.0,
+      "all_guest_prices": [
+        30.0
+      ],
+      "signed": 0,
+      "capacity": 12,
+      "status": "正在报名",
+      "list_aa": false,
+      "rank": 48,
+      "aa_type": "否"
+    },
+    {
+      "id": "1681185",
+      "url": "https://www.yulinjue.com/activitys/1681185.html",
+      "title": "【伯明顿羽毛球俱乐部】西三环 【周一】上午8-10点 来层高10米 气垫 双龙骨 标准比赛地胶 通风良好的好球馆🏸 🎁报名费28元   爽爽💦局 AA球费 球馆对面10米停车场入口 会员优惠 每月满10次叠加🎁赠送储值",
+      "date": "2026-12-07",
+      "start": "08:00",
+      "end": "10:00",
+      "location": "伯明顿羽毛球馆",
+      "organizer": "伯明顿羽球俱乐部",
+      "fee_text": "活动费用： 会员 28.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 30.00 /人",
+      "guest_price": 30.0,
+      "all_guest_prices": [
+        30.0
+      ],
+      "signed": 0,
+      "capacity": 16,
+      "status": "正在报名",
+      "list_aa": false,
+      "rank": 49,
+      "aa_type": "球费AA"
+    },
+    {
+      "id": "1681081",
+      "url": "https://www.yulinjue.com/activitys/1681081.html",
+      "title": "京体一拍必合9-12（含徽羽Y6pro球）30/人暖气开放免费停车洗澡，提供热水水果面包零食充电宝服务",
+      "date": "2026-12-07",
+      "start": "09:00",
+      "end": "12:00",
+      "location": "京体运动中心(西三旗店)",
+      "organizer": "一拍必合",
+      "fee_text": "活动费用： 会员 30.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 30.00 /人",
+      "guest_price": 30.0,
+      "all_guest_prices": [
+        30.0
+      ],
+      "signed": 7,
+      "capacity": 28,
+      "status": "正在报名",
+      "list_aa": false,
+      "rank": 50,
       "aa_type": "否"
     },
     {
@@ -3236,7 +2191,7 @@
       "capacity": 30,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 2,
+      "rank": 1,
       "aa_type": "否"
     },
     {
@@ -3257,7 +2212,7 @@
       "capacity": 30,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 3,
+      "rank": 2,
       "aa_type": "否"
     },
     {
@@ -3278,7 +2233,7 @@
       "capacity": 32,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 4,
+      "rank": 3,
       "aa_type": "否"
     },
     {
@@ -3299,28 +2254,7 @@
       "capacity": 29,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 5,
-      "aa_type": "否"
-    },
-    {
-      "id": "1681538",
-      "url": "https://www.yulinjue.com/activitys/1681538.html",
-      "title": "启航工作日晨练活动8-11会员单次8.88元",
-      "date": "2026-12-08",
-      "start": "08:00",
-      "end": "11:00",
-      "location": "启航羽毛球馆",
-      "organizer": "启航华彩羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 .00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 13.88 /人",
-      "guest_price": 13.88,
-      "all_guest_prices": [
-        13.88
-      ],
-      "signed": 0,
-      "capacity": 42,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 6,
+      "rank": 4,
       "aa_type": "否"
     },
     {
@@ -3341,7 +2275,7 @@
       "capacity": 42,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 7,
+      "rank": 5,
       "aa_type": "否"
     },
     {
@@ -3362,28 +2296,7 @@
       "capacity": 22,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 8,
-      "aa_type": "否"
-    },
-    {
-      "id": "1681421",
-      "url": "https://www.yulinjue.com/activitys/1681421.html",
-      "title": "朵朵羽球俱乐部（第1次参加活动请加微信进群A球费）",
-      "date": "2026-12-08",
-      "start": "12:00",
-      "end": "14:00",
-      "location": "北京中天路通智控科技有限公司",
-      "organizer": "朵朵羽球俱乐部",
-      "fee_text": "活动费用： 会员 15.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 15.00 /人",
-      "guest_price": 15.0,
-      "all_guest_prices": [
-        15.0
-      ],
-      "signed": 0,
-      "capacity": 22,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 9,
+      "rank": 6,
       "aa_type": "否"
     },
     {
@@ -3404,28 +2317,7 @@
       "capacity": 42,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 10,
-      "aa_type": "否"
-    },
-    {
-      "id": "1681718",
-      "url": "https://www.yulinjue.com/activitys/1681718.html",
-      "title": "大屯动力厂午后局【室内已供暖】",
-      "date": "2026-12-08",
-      "start": "13:00",
-      "end": "16:00",
-      "location": "威克多·大屯动力厂(西门)",
-      "organizer": "羽薇",
-      "fee_text": "活动费用： 会员 15.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 15.00 /人",
-      "guest_price": 15.0,
-      "all_guest_prices": [
-        15.0
-      ],
-      "signed": 0,
-      "capacity": 42,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 11,
+      "rank": 7,
       "aa_type": "否"
     },
     {
@@ -3446,7 +2338,7 @@
       "capacity": 36,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 12,
+      "rank": 8,
       "aa_type": "否"
     },
     {
@@ -3467,7 +2359,7 @@
       "capacity": 20,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 13,
+      "rank": 9,
       "aa_type": "否"
     },
     {
@@ -3488,7 +2380,7 @@
       "capacity": 24,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 14,
+      "rank": 10,
       "aa_type": "否"
     },
     {
@@ -3509,28 +2401,7 @@
       "capacity": 22,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 15,
-      "aa_type": "否"
-    },
-    {
-      "id": "1681814",
-      "url": "https://www.yulinjue.com/activitys/1681814.html",
-      "title": "巩华新村福利羽毛球下午2/5，三小时15元每人；包训练级用球！可自备！",
-      "date": "2026-12-08",
-      "start": "14:00",
-      "end": "17:00",
-      "location": "巩华新村",
-      "organizer": "巩华新村羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 15.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 15.00 /人",
-      "guest_price": 15.0,
-      "all_guest_prices": [
-        15.0
-      ],
-      "signed": 0,
-      "capacity": 22,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 16,
+      "rank": 11,
       "aa_type": "否"
     },
     {
@@ -3551,7 +2422,7 @@
       "capacity": 20,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 17,
+      "rank": 12,
       "aa_type": "否"
     },
     {
@@ -3572,7 +2443,7 @@
       "capacity": 36,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 18,
+      "rank": 13,
       "aa_type": "否"
     },
     {
@@ -3594,7 +2465,7 @@
       "capacity": 16,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 19,
+      "rank": 14,
       "aa_type": "否"
     },
     {
@@ -3615,7 +2486,7 @@
       "capacity": 36,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 20,
+      "rank": 15,
       "aa_type": "否"
     },
     {
@@ -3636,7 +2507,7 @@
       "capacity": 12,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 21,
+      "rank": 16,
       "aa_type": "否"
     },
     {
@@ -3657,7 +2528,7 @@
       "capacity": 25,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 22,
+      "rank": 17,
       "aa_type": "球费AA"
     },
     {
@@ -3678,7 +2549,7 @@
       "capacity": 22,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 23,
+      "rank": 18,
       "aa_type": "否"
     },
     {
@@ -3699,7 +2570,7 @@
       "capacity": 25,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 24,
+      "rank": 19,
       "aa_type": "否"
     },
     {
@@ -3720,7 +2591,7 @@
       "capacity": 14,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 25,
+      "rank": 20,
       "aa_type": "否"
     },
     {
@@ -3741,7 +2612,7 @@
       "capacity": 14,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 26,
+      "rank": 21,
       "aa_type": "否"
     },
     {
@@ -3762,7 +2633,7 @@
       "capacity": 14,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 27,
+      "rank": 22,
       "aa_type": "否"
     },
     {
@@ -3783,7 +2654,28 @@
       "capacity": 19,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 28,
+      "rank": 23,
+      "aa_type": "否"
+    },
+    {
+      "id": "1681720",
+      "url": "https://www.yulinjue.com/activitys/1681720.html",
+      "title": "启航工作日下午1-4点三小时畅打活动15～20元（含球）",
+      "date": "2026-12-08",
+      "start": "13:00",
+      "end": "16:00",
+      "location": "启航羽毛球馆",
+      "organizer": "启航华彩羽毛球俱乐部",
+      "fee_text": "活动费用： 会员 .00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 20.00 /人",
+      "guest_price": 20.0,
+      "all_guest_prices": [
+        20.0
+      ],
+      "signed": 0,
+      "capacity": 12,
+      "status": "正在报名",
+      "list_aa": false,
+      "rank": 24,
       "aa_type": "否"
     },
     {
@@ -3804,28 +2696,28 @@
       "capacity": 14,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 29,
+      "rank": 25,
       "aa_type": "否"
     },
     {
-      "id": "1681739",
-      "url": "https://www.yulinjue.com/activitys/1681739.html",
-      "title": "康城俱乐部【小时光女双14-16点】22包球畅打免费停车",
+      "id": "1681572",
+      "url": "https://www.yulinjue.com/activitys/1681572.html",
+      "title": "国家体育馆快乐约球^O^下午场3小时（球自备）",
       "date": "2026-12-08",
       "start": "14:00",
-      "end": "16:00",
-      "location": "康城羽毛球馆",
-      "organizer": "康城羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 22.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 22.00 /人",
-      "guest_price": 22.0,
+      "end": "17:00",
+      "location": "国家体育馆",
+      "organizer": "北京呼风唤羽俱乐部",
+      "fee_text": "活动费用： 会员 20.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 20.00 /人",
+      "guest_price": 20.0,
       "all_guest_prices": [
-        22.0
+        20.0
       ],
-      "signed": 2,
-      "capacity": 15,
+      "signed": 0,
+      "capacity": 14,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 30,
+      "rank": 26,
       "aa_type": "否"
     },
     {
@@ -3847,7 +2739,7 @@
       "capacity": 60,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 31,
+      "rank": 27,
       "aa_type": "否"
     },
     {
@@ -3868,70 +2760,7 @@
       "capacity": 24,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 32,
-      "aa_type": "否"
-    },
-    {
-      "id": "1681642",
-      "url": "https://www.yulinjue.com/activitys/1681642.html",
-      "title": "停车免费，提前报备车牌号",
-      "date": "2026-12-08",
-      "start": "07:00",
-      "end": "12:00",
-      "location": "北京农业职业学院国际教育学院",
-      "organizer": "东羽体育羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 20.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 25.00 /人",
-      "guest_price": 25.0,
-      "all_guest_prices": [
-        25.0
-      ],
-      "signed": 0,
-      "capacity": 18,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 33,
-      "aa_type": "否"
-    },
-    {
-      "id": "1681642",
-      "url": "https://www.yulinjue.com/activitys/1681642.html",
-      "title": "停车免费，提前报备车牌号",
-      "date": "2026-12-08",
-      "start": "07:00",
-      "end": "12:00",
-      "location": "北京农业职业学院国际教育学院",
-      "organizer": "东羽体育羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 20.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 25.00 /人",
-      "guest_price": 25.0,
-      "all_guest_prices": [
-        25.0
-      ],
-      "signed": 0,
-      "capacity": 18,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 34,
-      "aa_type": "否"
-    },
-    {
-      "id": "1681642",
-      "url": "https://www.yulinjue.com/activitys/1681642.html",
-      "title": "停车免费，提前报备车牌号",
-      "date": "2026-12-08",
-      "start": "07:00",
-      "end": "12:00",
-      "location": "北京农业职业学院国际教育学院",
-      "organizer": "东羽体育羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 20.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 25.00 /人",
-      "guest_price": 25.0,
-      "all_guest_prices": [
-        25.0
-      ],
-      "signed": 0,
-      "capacity": 18,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 35,
+      "rank": 28,
       "aa_type": "否"
     },
     {
@@ -3952,7 +2781,7 @@
       "capacity": 28,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 36,
+      "rank": 29,
       "aa_type": "否"
     },
     {
@@ -3973,7 +2802,7 @@
       "capacity": 38,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 37,
+      "rank": 30,
       "aa_type": "否"
     },
     {
@@ -3994,7 +2823,7 @@
       "capacity": 16,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 38,
+      "rank": 31,
       "aa_type": "否"
     },
     {
@@ -4015,7 +2844,7 @@
       "capacity": 24,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 39,
+      "rank": 32,
       "aa_type": "球费AA"
     },
     {
@@ -4036,7 +2865,7 @@
       "capacity": 8,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 40,
+      "rank": 33,
       "aa_type": "球费AA"
     },
     {
@@ -4057,7 +2886,7 @@
       "capacity": 24,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 41,
+      "rank": 34,
       "aa_type": "否"
     },
     {
@@ -4078,7 +2907,7 @@
       "capacity": 16,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 42,
+      "rank": 35,
       "aa_type": "否"
     },
     {
@@ -4099,7 +2928,7 @@
       "capacity": 24,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 43,
+      "rank": 36,
       "aa_type": "否"
     },
     {
@@ -4120,7 +2949,7 @@
       "capacity": 24,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 44,
+      "rank": 37,
       "aa_type": "否"
     },
     {
@@ -4141,7 +2970,7 @@
       "capacity": 16,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 45,
+      "rank": 38,
       "aa_type": "球费AA"
     },
     {
@@ -4162,7 +2991,7 @@
       "capacity": 37,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 46,
+      "rank": 39,
       "aa_type": "否"
     },
     {
@@ -4184,7 +3013,7 @@
       "capacity": 20,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 47,
+      "rank": 40,
       "aa_type": "否"
     },
     {
@@ -4205,7 +3034,7 @@
       "capacity": 12,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 48,
+      "rank": 41,
       "aa_type": "否"
     },
     {
@@ -4226,7 +3055,7 @@
       "capacity": 20,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 49,
+      "rank": 42,
       "aa_type": "否"
     },
     {
@@ -4246,6 +3075,154 @@
       ],
       "signed": 9,
       "capacity": 56,
+      "status": "正在报名",
+      "list_aa": false,
+      "rank": 43,
+      "aa_type": "否"
+    },
+    {
+      "id": "1681590",
+      "url": "https://www.yulinjue.com/activitys/1681590.html",
+      "title": "龙脉早场羽你同行",
+      "date": "2026-12-08",
+      "start": "09:00",
+      "end": "11:00",
+      "location": "龙脉羽毛球馆",
+      "organizer": "羽你同行晨练",
+      "fee_text": "活动费用： 会员 30.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 30.00 /人 | 女会员 29.00 /人\n\t\t\t\t\t\t\t\t\t\t\t女游客 29.00 /人",
+      "guest_price": 29.0,
+      "all_guest_prices": [
+        30.0,
+        29.0
+      ],
+      "signed": 6,
+      "capacity": 16,
+      "status": "正在报名",
+      "list_aa": false,
+      "rank": 44,
+      "aa_type": "否"
+    },
+    {
+      "id": "1681806",
+      "url": "https://www.yulinjue.com/activitys/1681806.html",
+      "title": "【健羽早场】【10-13点3h2h1h自选报名】【早鸟优惠3元】【球费AA热水零食】工作日10-13点",
+      "date": "2026-12-08",
+      "start": "10:00",
+      "end": "13:00",
+      "location": "健羽国际羽毛球馆",
+      "organizer": "羽乐人生",
+      "fee_text": "活动费用： 会员 29.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 29.00 /人",
+      "guest_price": 29.0,
+      "all_guest_prices": [
+        29.0
+      ],
+      "signed": 9,
+      "capacity": 76,
+      "status": "正在报名",
+      "list_aa": false,
+      "rank": 45,
+      "aa_type": "球费AA"
+    },
+    {
+      "id": "1681366",
+      "url": "https://www.yulinjue.com/activitys/1681366.html",
+      "title": "羽食聚进",
+      "date": "2026-12-08",
+      "start": "07:00",
+      "end": "12:00",
+      "location": "胜古体育馆（安贞店）",
+      "organizer": "羽食聚进",
+      "fee_text": "活动费用： 会员 30.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 30.00 /人",
+      "guest_price": 30.0,
+      "all_guest_prices": [
+        30.0
+      ],
+      "signed": 12,
+      "capacity": 50,
+      "status": "正在报名",
+      "list_aa": false,
+      "rank": 46,
+      "aa_type": "否"
+    },
+    {
+      "id": "1681818",
+      "url": "https://www.yulinjue.com/activitys/1681818.html",
+      "title": "海升晨练",
+      "date": "2026-12-08",
+      "start": "07:00",
+      "end": "08:30",
+      "location": "海升篮羽体育中心",
+      "organizer": "海升晨练俱乐部",
+      "fee_text": "活动费用： 会员 25.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 30.00 /人",
+      "guest_price": 30.0,
+      "all_guest_prices": [
+        30.0
+      ],
+      "signed": 0,
+      "capacity": 12,
+      "status": "正在报名",
+      "list_aa": false,
+      "rank": 47,
+      "aa_type": "否"
+    },
+    {
+      "id": "1681610",
+      "url": "https://www.yulinjue.com/activitys/1681610.html",
+      "title": "【伯明顿羽毛球俱乐部】西三环 【周二】上午8-10点 来层高10米 气垫 双龙骨 标准比赛地胶 通风良好的好球馆🏸 🎁报名费28元   爽爽💦局 AA球费 球馆对面10米停车场入口 会员优惠 每月满10次叠加🎁赠送储值",
+      "date": "2026-12-08",
+      "start": "08:00",
+      "end": "10:00",
+      "location": "伯明顿羽毛球馆",
+      "organizer": "伯明顿羽球俱乐部",
+      "fee_text": "活动费用： 会员 28.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 30.00 /人",
+      "guest_price": 30.0,
+      "all_guest_prices": [
+        30.0
+      ],
+      "signed": 0,
+      "capacity": 16,
+      "status": "正在报名",
+      "list_aa": false,
+      "rank": 48,
+      "aa_type": "球费AA"
+    },
+    {
+      "id": "1681585",
+      "url": "https://www.yulinjue.com/activitys/1681585.html",
+      "title": "【京亿球球馆自营】【早场畅打】周二早8-12点",
+      "date": "2026-12-08",
+      "start": "08:00",
+      "end": "12:00",
+      "location": "京亿球篮羽中心",
+      "organizer": "京亿球俱乐部",
+      "fee_text": "活动费用： 会员 28.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 30.00 /人",
+      "guest_price": 30.0,
+      "all_guest_prices": [
+        30.0
+      ],
+      "signed": 0,
+      "capacity": 6,
+      "status": "正在报名",
+      "list_aa": false,
+      "rank": 49,
+      "aa_type": "否"
+    },
+    {
+      "id": "1681631",
+      "url": "https://www.yulinjue.com/activitys/1681631.html",
+      "title": "京体一拍必合9-12（含徽羽Y6pro球）30/人 暖气开放免费停车洗澡，提供热水水果面包零食充电宝服务",
+      "date": "2026-12-08",
+      "start": "09:00",
+      "end": "12:00",
+      "location": "海淀区京体运动中心(西三旗店)",
+      "organizer": "一拍必合",
+      "fee_text": "活动费用： 会员 30.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 30.00 /人",
+      "guest_price": 30.0,
+      "all_guest_prices": [
+        30.0
+      ],
+      "signed": 0,
+      "capacity": 22,
       "status": "正在报名",
       "list_aa": false,
       "rank": 50,
@@ -4273,6 +3250,27 @@
       "aa_type": "否"
     },
     {
+      "id": "1682053",
+      "url": "https://www.yulinjue.com/activitys/1682053.html",
+      "title": "京旺羽毛球俱乐部-早场",
+      "date": "2026-12-09",
+      "start": "07:30",
+      "end": "10:30",
+      "location": "京旺家园体育馆",
+      "organizer": "京旺羽毛球俱乐部",
+      "fee_text": "活动费用： 会员 9.90 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 9.90 /人",
+      "guest_price": 9.9,
+      "all_guest_prices": [
+        9.9
+      ],
+      "signed": 0,
+      "capacity": 22,
+      "status": "正在报名",
+      "list_aa": false,
+      "rank": 2,
+      "aa_type": "否"
+    },
+    {
       "id": "1681982",
       "url": "https://www.yulinjue.com/activitys/1681982.html",
       "title": "旭日星空羽毛球-关庄俱乐部",
@@ -4290,7 +3288,7 @@
       "capacity": 30,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 2,
+      "rank": 3,
       "aa_type": "否"
     },
     {
@@ -4312,7 +3310,7 @@
       "capacity": 1,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 3,
+      "rank": 4,
       "aa_type": "否"
     },
     {
@@ -4333,7 +3331,7 @@
       "capacity": 32,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 4,
+      "rank": 5,
       "aa_type": "否"
     },
     {
@@ -4354,7 +3352,28 @@
       "capacity": 23,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 5,
+      "rank": 6,
+      "aa_type": "否"
+    },
+    {
+      "id": "1682078",
+      "url": "https://www.yulinjue.com/activitys/1682078.html",
+      "title": "启航工作日晨练活动8-11会员单次8.88元",
+      "date": "2026-12-09",
+      "start": "08:00",
+      "end": "11:00",
+      "location": "启航羽毛球馆",
+      "organizer": "启航华彩羽毛球俱乐部",
+      "fee_text": "活动费用： 会员 .00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 13.88 /人",
+      "guest_price": 13.88,
+      "all_guest_prices": [
+        13.88
+      ],
+      "signed": 1,
+      "capacity": 36,
+      "status": "正在报名",
+      "list_aa": false,
+      "rank": 7,
       "aa_type": "否"
     },
     {
@@ -4375,7 +3394,7 @@
       "capacity": 42,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 6,
+      "rank": 8,
       "aa_type": "否"
     },
     {
@@ -4396,7 +3415,7 @@
       "capacity": 26,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 7,
+      "rank": 9,
       "aa_type": "否"
     },
     {
@@ -4417,7 +3436,7 @@
       "capacity": 22,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 8,
+      "rank": 10,
       "aa_type": "否"
     },
     {
@@ -4438,7 +3457,28 @@
       "capacity": 28,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 9,
+      "rank": 11,
+      "aa_type": "否"
+    },
+    {
+      "id": "1681952",
+      "url": "https://www.yulinjue.com/activitys/1681952.html",
+      "title": "朵朵羽球俱乐部（第1次参加活动请加微信进群A球费）",
+      "date": "2026-12-09",
+      "start": "12:00",
+      "end": "14:00",
+      "location": "北京中天路通智控科技有限公司",
+      "organizer": "朵朵羽球俱乐部",
+      "fee_text": "活动费用： 会员 15.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 15.00 /人",
+      "guest_price": 15.0,
+      "all_guest_prices": [
+        15.0
+      ],
+      "signed": 0,
+      "capacity": 28,
+      "status": "正在报名",
+      "list_aa": false,
+      "rank": 12,
       "aa_type": "否"
     },
     {
@@ -4459,7 +3499,49 @@
       "capacity": 42,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 10,
+      "rank": 13,
+      "aa_type": "否"
+    },
+    {
+      "id": "1682355",
+      "url": "https://www.yulinjue.com/activitys/1682355.html",
+      "title": "巩华新村福利羽毛球，下午2/5；15元包球（训练级用球）",
+      "date": "2026-12-09",
+      "start": "13:00",
+      "end": "16:00",
+      "location": "巩华新村",
+      "organizer": "巩华新村羽毛球俱乐部",
+      "fee_text": "活动费用： 会员 15.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 15.00 /人",
+      "guest_price": 15.0,
+      "all_guest_prices": [
+        15.0
+      ],
+      "signed": 0,
+      "capacity": 22,
+      "status": "正在报名",
+      "list_aa": false,
+      "rank": 14,
+      "aa_type": "否"
+    },
+    {
+      "id": "1682355",
+      "url": "https://www.yulinjue.com/activitys/1682355.html",
+      "title": "巩华新村福利羽毛球，下午2/5；15元包球（训练级用球）",
+      "date": "2026-12-09",
+      "start": "13:00",
+      "end": "16:00",
+      "location": "巩华新村",
+      "organizer": "巩华新村羽毛球俱乐部",
+      "fee_text": "活动费用： 会员 15.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 15.00 /人",
+      "guest_price": 15.0,
+      "all_guest_prices": [
+        15.0
+      ],
+      "signed": 0,
+      "capacity": 22,
+      "status": "正在报名",
+      "list_aa": false,
+      "rank": 15,
       "aa_type": "否"
     },
     {
@@ -4480,7 +3562,7 @@
       "capacity": 36,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 11,
+      "rank": 16,
       "aa_type": "否"
     },
     {
@@ -4501,7 +3583,28 @@
       "capacity": 12,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 12,
+      "rank": 17,
+      "aa_type": "否"
+    },
+    {
+      "id": "1681977",
+      "url": "https://www.yulinjue.com/activitys/1681977.html",
+      "title": "朵朵羽球俱乐部（第1次参加活动请加微信进群A球费）",
+      "date": "2026-12-09",
+      "start": "14:00",
+      "end": "16:00",
+      "location": "北京中天路通智控科技有限公司",
+      "organizer": "朵朵羽球俱乐部",
+      "fee_text": "活动费用： 会员 15.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 15.00 /人",
+      "guest_price": 15.0,
+      "all_guest_prices": [
+        15.0
+      ],
+      "signed": 0,
+      "capacity": 18,
+      "status": "正在报名",
+      "list_aa": false,
+      "rank": 18,
       "aa_type": "否"
     },
     {
@@ -4522,7 +3625,7 @@
       "capacity": 12,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 13,
+      "rank": 19,
       "aa_type": "否"
     },
     {
@@ -4543,7 +3646,7 @@
       "capacity": 20,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 14,
+      "rank": 20,
       "aa_type": "否"
     },
     {
@@ -4564,7 +3667,28 @@
       "capacity": 36,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 15,
+      "rank": 21,
+      "aa_type": "否"
+    },
+    {
+      "id": "1681913",
+      "url": "https://www.yulinjue.com/activitys/1681913.html",
+      "title": "北苑运动中心周三晨练场（不能空降）暖气已开启   前台扫码免费停车",
+      "date": "2026-12-09",
+      "start": "08:00",
+      "end": "12:00",
+      "location": "北苑运动中心",
+      "organizer": "北苑运动中心",
+      "fee_text": "活动费用： 会员 .00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 16.00 /人",
+      "guest_price": 16.0,
+      "all_guest_prices": [
+        16.0
+      ],
+      "signed": 0,
+      "capacity": 36,
+      "status": "正在报名",
+      "list_aa": false,
+      "rank": 22,
       "aa_type": "否"
     },
     {
@@ -4585,7 +3709,7 @@
       "capacity": 20,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 16,
+      "rank": 23,
       "aa_type": "否"
     },
     {
@@ -4606,28 +3730,7 @@
       "capacity": 14,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 17,
-      "aa_type": "球费AA"
-    },
-    {
-      "id": "1682301",
-      "url": "https://www.yulinjue.com/activitys/1682301.html",
-      "title": "早场畅打两小时场地费16.8  自带球",
-      "date": "2026-12-09",
-      "start": "09:00",
-      "end": "11:00",
-      "location": "青羽四惠东羽毛球馆",
-      "organizer": "青羽—四惠东羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 15.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 16.80 /人",
-      "guest_price": 16.8,
-      "all_guest_prices": [
-        16.8
-      ],
-      "signed": 0,
-      "capacity": 14,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 18,
+      "rank": 24,
       "aa_type": "球费AA"
     },
     {
@@ -4649,7 +3752,7 @@
       "capacity": 10,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 19,
+      "rank": 25,
       "aa_type": "否"
     },
     {
@@ -4670,7 +3773,7 @@
       "capacity": 36,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 20,
+      "rank": 26,
       "aa_type": "否"
     },
     {
@@ -4691,7 +3794,7 @@
       "capacity": 25,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 21,
+      "rank": 27,
       "aa_type": "球费AA"
     },
     {
@@ -4712,7 +3815,7 @@
       "capacity": 22,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 22,
+      "rank": 28,
       "aa_type": "否"
     },
     {
@@ -4733,28 +3836,7 @@
       "capacity": 25,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 23,
-      "aa_type": "否"
-    },
-    {
-      "id": "1682359",
-      "url": "https://www.yulinjue.com/activitys/1682359.html",
-      "title": "康城俱乐部【早场8-12任意两小时】19.9包球畅打",
-      "date": "2026-12-09",
-      "start": "08:00",
-      "end": "12:00",
-      "location": "康城羽毛球馆",
-      "organizer": "康城羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 19.90 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 20.00 /人",
-      "guest_price": 20.0,
-      "all_guest_prices": [
-        20.0
-      ],
-      "signed": 0,
-      "capacity": 20,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 24,
+      "rank": 29,
       "aa_type": "否"
     },
     {
@@ -4775,7 +3857,7 @@
       "capacity": 14,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 25,
+      "rank": 30,
       "aa_type": "否"
     },
     {
@@ -4796,7 +3878,7 @@
       "capacity": 14,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 26,
+      "rank": 31,
       "aa_type": "否"
     },
     {
@@ -4817,7 +3899,7 @@
       "capacity": 14,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 27,
+      "rank": 32,
       "aa_type": "否"
     },
     {
@@ -4838,7 +3920,7 @@
       "capacity": 19,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 28,
+      "rank": 33,
       "aa_type": "否"
     },
     {
@@ -4859,7 +3941,28 @@
       "capacity": 12,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 29,
+      "rank": 34,
+      "aa_type": "否"
+    },
+    {
+      "id": "1682261",
+      "url": "https://www.yulinjue.com/activitys/1682261.html",
+      "title": "启航工作日下午1-4点三小时畅打活动15～20元（含球）",
+      "date": "2026-12-09",
+      "start": "13:00",
+      "end": "16:00",
+      "location": "启航羽毛球馆",
+      "organizer": "启航华彩羽毛球俱乐部",
+      "fee_text": "活动费用： 会员 .00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 20.00 /人",
+      "guest_price": 20.0,
+      "all_guest_prices": [
+        20.0
+      ],
+      "signed": 0,
+      "capacity": 12,
+      "status": "正在报名",
+      "list_aa": false,
+      "rank": 35,
       "aa_type": "否"
     },
     {
@@ -4880,7 +3983,7 @@
       "capacity": 18,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 30,
+      "rank": 36,
       "aa_type": "否"
     },
     {
@@ -4901,7 +4004,28 @@
       "capacity": 12,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 31,
+      "rank": 37,
+      "aa_type": "球费AA"
+    },
+    {
+      "id": "1682079",
+      "url": "https://www.yulinjue.com/activitys/1682079.html",
+      "title": "启航下午场活动2.5H亚3/澳5AA（第1次参加活动请加微信进群A球费））",
+      "date": "2026-12-09",
+      "start": "13:30",
+      "end": "16:00",
+      "location": "启航羽毛球馆",
+      "organizer": "启航华彩羽毛球俱乐部",
+      "fee_text": "活动费用： 会员 .00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 20.00 /人",
+      "guest_price": 20.0,
+      "all_guest_prices": [
+        20.0
+      ],
+      "signed": 0,
+      "capacity": 12,
+      "status": "正在报名",
+      "list_aa": false,
+      "rank": 38,
       "aa_type": "球费AA"
     },
     {
@@ -4922,7 +4046,7 @@
       "capacity": 14,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 32,
+      "rank": 39,
       "aa_type": "否"
     },
     {
@@ -4944,49 +4068,7 @@
       "capacity": 60,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 33,
-      "aa_type": "否"
-    },
-    {
-      "id": "1681994",
-      "url": "https://www.yulinjue.com/activitys/1681994.html",
-      "title": "【房山长阳小熊羽球】【专业龙骨地板-新馆特惠周中午场不含球】【免费停车】12-14点周3",
-      "date": "2026-12-09",
-      "start": "12:00",
-      "end": "14:00",
-      "location": "小熊羽毛球馆",
-      "organizer": "羽乐人生",
-      "fee_text": "活动费用： 会员 19.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 23.00 /人",
-      "guest_price": 23.0,
-      "all_guest_prices": [
-        23.0
-      ],
-      "signed": 4,
-      "capacity": 24,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 34,
-      "aa_type": "否"
-    },
-    {
-      "id": "1681994",
-      "url": "https://www.yulinjue.com/activitys/1681994.html",
-      "title": "【房山长阳小熊羽球】【专业龙骨地板-新馆特惠周中午场不含球】【免费停车】12-14点周3",
-      "date": "2026-12-09",
-      "start": "12:00",
-      "end": "14:00",
-      "location": "小熊羽毛球馆",
-      "organizer": "羽乐人生",
-      "fee_text": "活动费用： 会员 19.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 23.00 /人",
-      "guest_price": 23.0,
-      "all_guest_prices": [
-        23.0
-      ],
-      "signed": 4,
-      "capacity": 24,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 35,
+      "rank": 40,
       "aa_type": "否"
     },
     {
@@ -5007,7 +4089,7 @@
       "capacity": 18,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 36,
+      "rank": 41,
       "aa_type": "否"
     },
     {
@@ -5028,7 +4110,7 @@
       "capacity": 28,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 37,
+      "rank": 42,
       "aa_type": "否"
     },
     {
@@ -5049,7 +4131,7 @@
       "capacity": 38,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 38,
+      "rank": 43,
       "aa_type": "否"
     },
     {
@@ -5070,7 +4152,7 @@
       "capacity": 16,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 39,
+      "rank": 44,
       "aa_type": "否"
     },
     {
@@ -5091,7 +4173,7 @@
       "capacity": 24,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 40,
+      "rank": 45,
       "aa_type": "球费AA"
     },
     {
@@ -5112,7 +4194,7 @@
       "capacity": 20,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 41,
+      "rank": 46,
       "aa_type": "否"
     },
     {
@@ -5133,7 +4215,7 @@
       "capacity": 24,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 42,
+      "rank": 47,
       "aa_type": "否"
     },
     {
@@ -5154,7 +4236,7 @@
       "capacity": 16,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 43,
+      "rank": 48,
       "aa_type": "否"
     },
     {
@@ -5175,7 +4257,7 @@
       "capacity": 24,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 44,
+      "rank": 49,
       "aa_type": "否"
     },
     {
@@ -5196,116 +4278,8 @@
       "capacity": 22,
       "status": "正在报名",
       "list_aa": false,
-      "rank": 45,
-      "aa_type": "球费AA"
-    },
-    {
-      "id": "1682289",
-      "url": "https://www.yulinjue.com/activitys/1682289.html",
-      "title": "轻羽飞阳【晨练局7-12点】周一到周五，自备球免费停车🅿️位",
-      "date": "2026-12-09",
-      "start": "07:00",
-      "end": "12:00",
-      "location": "威克多·大屯动力厂(西门)",
-      "organizer": "大屯动力厂官方【轻羽飞阳】",
-      "fee_text": "活动费用： 会员 25.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 28.00 /人",
-      "guest_price": 28.0,
-      "all_guest_prices": [
-        28.0
-      ],
-      "signed": 5,
-      "capacity": 38,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 46,
-      "aa_type": "否"
-    },
-    {
-      "id": "1682182",
-      "url": "https://www.yulinjue.com/activitys/1682182.html",
-      "title": "昌盛大厦，欢乐畅打，报名三次可成会员（不含球）",
-      "date": "2026-12-09",
-      "start": "09:00",
-      "end": "11:00",
-      "location": "昌盛大厦",
-      "organizer": "璀璨世纪羽毛球学院",
-      "fee_text": "活动费用： 会员 28.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 30.00 /人 | 女会员 26.00 /人\n\t\t\t\t\t\t\t\t\t\t\t女游客 28.00 /人",
-      "guest_price": 28.0,
-      "all_guest_prices": [
-        30.0,
-        28.0
-      ],
-      "signed": 0,
-      "capacity": 20,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 47,
-      "aa_type": "否"
-    },
-    {
-      "id": "1682182",
-      "url": "https://www.yulinjue.com/activitys/1682182.html",
-      "title": "昌盛大厦，欢乐畅打，报名三次可成会员（不含球）",
-      "date": "2026-12-09",
-      "start": "09:00",
-      "end": "11:00",
-      "location": "昌盛大厦",
-      "organizer": "璀璨世纪羽毛球学院",
-      "fee_text": "活动费用： 会员 28.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 30.00 /人 | 女会员 26.00 /人\n\t\t\t\t\t\t\t\t\t\t\t女游客 28.00 /人",
-      "guest_price": 28.0,
-      "all_guest_prices": [
-        30.0,
-        28.0
-      ],
-      "signed": 0,
-      "capacity": 20,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 48,
-      "aa_type": "否"
-    },
-    {
-      "id": "1682311",
-      "url": "https://www.yulinjue.com/activitys/1682311.html",
-      "title": "教练陪打，指导动作，周三晚场，门票25元，A球",
-      "date": "2026-12-09",
-      "start": "18:00",
-      "end": "21:00",
-      "location": "领动羽毛球馆(三一产业园店)",
-      "organizer": "领动羽毛球俱乐部",
-      "fee_text": "活动费用： 会员 25.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 28.00 /人",
-      "guest_price": 28.0,
-      "all_guest_prices": [
-        28.0
-      ],
-      "signed": 0,
-      "capacity": 20,
-      "status": "正在报名",
-      "list_aa": false,
-      "rank": 49,
-      "aa_type": "否"
-    },
-    {
-      "id": "1681949",
-      "url": "https://www.yulinjue.com/activitys/1681949.html",
-      "title": "🌻亮羽🏸羽之道早8-10/9-11 点",
-      "date": "2026-12-09",
-      "start": "08:00",
-      "end": "11:00",
-      "location": "羽之道羽毛球馆",
-      "organizer": "亮羽🏸俱乐部",
-      "fee_text": "活动费用： 会员 29.00 /人\n\t\t\t\t\t\t\t\t\t\t\t游客 31.00 /人 | 女会员 27.00 /人\n\t\t\t\t\t\t\t\t\t\t\t女游客 29.00 /人",
-      "guest_price": 29.0,
-      "all_guest_prices": [
-        31.0,
-        29.0
-      ],
-      "signed": 9,
-      "capacity": 58,
-      "status": "正在报名",
-      "list_aa": false,
       "rank": 50,
-      "aa_type": "否"
+      "aa_type": "球费AA"
     }
   ]
 }
